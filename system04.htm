@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>系統展示 04：ESP32-S3 專注桌面裝置｜【B06】Nudge</title>
+  <title>系統展示 04：專注桌面小裝置｜【B06】Nudge</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
@@ -30,7 +30,7 @@
         <li><a href="index.htm">專題簡介</a></li>
         <li><a href="team.htm">組員資料</a></li>
         <li><a href="system01.htm">App 核心</a></li>
-        <li><a href="system02.htm">自律房與帳本</a></li>
+        <li><a href="system02.htm">自律房與防弊</a></li>
         <li><a href="system03.htm">Web 小鎮</a></li>
         <li><a href="system04.htm" class="active">實體裝置</a></li>
       </ul>
@@ -42,13 +42,13 @@
       <div class="section-header">
         <h2 class="section-title">
           <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-          Nudge 專注桌面裝置（ESP32-S3 Orbit &amp; Station）
+          Nudge 專注桌面小裝置（ESP32-S3）
         </h2>
-        <span class="section-sub">不必拿起手機即可開始專注，減少滑手機分心干擾</span>
+        <span class="section-sub">不用拿起手機就能開始專心，減少讀書時一直滑手機的誘惑</span>
       </div>
 
       <div class="shot-card reveal" style="margin-bottom: 2rem;">
-        <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 4-1：Nudge Orbit 實體裝置三幕預覽 — 待機夥伴（Ready）、專注倒數（Countdown）與完成回饋（Completion）">
+        <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 4-1：Nudge 桌面裝置螢幕畫面 — 依序顯示待機夥伴、專注倒數與完成鼓勵">
           <img src="assets/images/orbit-preview.png" alt="Nudge Orbit 實體裝置螢幕渲染預覽" />
           <span class="zoom-hint">
             <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
@@ -56,9 +56,9 @@
           </span>
         </button>
         <div class="shot-body">
-          <h3>1. 桌面專注裝置與軟硬整合架構</h3>
+          <h3>1. 擺在書桌上的專屬計時夥伴</h3>
           <p>
-            硬體端採用 <strong>Seeed Studio XIAO ESP32-S3</strong> 搭配 <strong>圓形螢幕／ST7789 螢幕、旋鈕（Encoder）、LED 燈條、光感測器與蜂鳴器</strong>，以 PlatformIO 開發韌體並透過 <code>shared/demo_contract.json</code> 與軟體端共用視覺規格。裝置以 USB 5V 供電，經 Web 後台透過 <strong>Cloud Functions</strong> 指派給使用者帳號後，即可透過 <strong>BLE GATT</strong> 與 Android 手機 App 連線；使用者只要轉動旋鈕即可選擇自律房並開始、暫停或完成專注，螢幕即時顯示倒數與像素角色、LED 燈條呈現進度，完成後專注紀錄自動寫入每日摘要。
+            很多時候我們只是想開手機看個計時器，結果一不小心就滑起社群軟體。為了解決這個問題，我們用 <strong>ESP32-S3</strong> 開發板搭配圓形螢幕、旋鈕、LED 燈條、光感測器與蜂鳴器，做了一個擺在書桌上的專注小裝置。插上 USB 5V 電源、透過網頁後台綁定帳號後，就會用藍牙跟手機 App 連線；轉一下旋鈕就能選自律房並開始或暫停計時，做完後紀錄會自動存進每日摘要裡。
           </p>
         </div>
       </div>
@@ -67,30 +67,30 @@
         <article class="card reveal">
           <h3>
             <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-            實體操作與 LED 進度燈條
+            旋鈕操作與燈條進度
           </h3>
           <p>
-            支援旋轉編碼器切換自律房與控制計時，搭配 40ms 按鍵防彈跳、LED 燈條進度顯示及非阻塞式蜂鳴器短音提示（開始 1 聲、完成 2 聲上行音），營造專注而不刺耳的桌面儀式感。
+            轉動旋鈕就能切換任務和自律房，按下按鈕開始倒數，旁邊的 LED 燈條會跟著顯示專注進度；開始與完成時會有輕柔的提示音（也可以一鍵靜音），在圖書館使用也不怕吵到人。
           </p>
         </article>
 
         <article class="card reveal">
           <h3>
             <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-            環境光感應自動調光
+            自動偵測環境亮度調光
           </h3>
           <p>
-            內建光感測器每秒採樣與平滑遲滯演算法，自動切換 <strong>30% / 55% / 80%</strong> 三段背光亮度，無論在白天教室或夜間書桌使用，螢幕皆維持舒適不刺眼的顯示效果。
+            裝置上有光感測器，會自動看書桌周圍的明暗度，切換 <strong>30% / 55% / 80%</strong> 三種螢幕亮度，白天看得清楚、晚上讀書也不會刺眼。
           </p>
         </article>
 
         <article class="card reveal">
           <h3>
             <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
-            NVS 離線暫存與 ACK 防重複機制
+            沒連線也能記，重連不重複算分
           </h3>
           <p>
-            裝置離線時仍可獨立計時，每筆專注事件皆帶有<strong>唯一 ID</strong> 並暫存於裝置 <strong>NVS</strong>（非揮發性記憶體）。待 BLE 重新連線、App 完成寫入並回傳確認訊息（<strong>ACK</strong>）後才清除佇列；雲端亦依事件 ID 去重，確保同一筆專注事件絕不會被重複計算獎勵。
+            就算手機不在身邊或藍牙斷線，裝置一樣能照常倒數，並把這筆專注紀錄（附帶專屬編號）先存在裝置記憶體裡；等下次連上手機並確認寫入雲端後才會清掉，同一筆時間絕對不會被重複算兩次。
           </p>
         </article>
       </div>
