@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>system09 技術架構與研究成果｜Nudge 輕推式自律養成平台</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon"><img src="assets/images/branding/mascot-star.png" alt="Nudge Logo" /></span>
+        <span class="brand-text">
+          <span class="brand-title">Nudge 輕推式自律養成平台</span>
+          <span class="brand-sub">中原大學資訊管理學系｜專題組別 B06</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm">專題簡介</a></li>
+        <li><a href="team.htm">組員資料</a></li>
+        <li><a href="system01.htm">系統總覽</a></li>
+        <li><a href="system02.htm">智慧任務</a></li>
+        <li><a href="system03.htm">專注計時</a></li>
+        <li><a href="system04.htm">健康生活</a></li>
+        <li><a href="system05.htm">AI 助手</a></li>
+        <li><a href="system06.htm">自律房</a></li>
+        <li><a href="system07.htm">角色養成</a></li>
+        <li><a href="system08.htm">Web 平台</a></li>
+        <li><a href="system09.htm" class="active">技術與研究</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section reveal" style="margin-top:0;">
+      <div class="section-header">
+        <h1 class="section-title" style="font-size:2rem;">從使用者需求，到可運作的資訊系統。</h1>
+        <span class="section-sub">system09｜技術架構與研究成果</span>
+      </div>
+      <p style="color: var(--ink-700);">
+        本頁說明 Nudge 實際採用的技術架構、資料庫關聯、安全隱私機制、系統功能測試結果與研究限制，清楚區分「已完成驗證」與「尚待後續研究」的範圍。
+      </p>
+    </section>
+
+    <!-- 1. 系統技術架構 -->
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">1. 系統技術架構</h2></div>
+      <div class="grid-3">
+        <article class="card"><h3>Flutter App</h3><p>跨平台手機應用，負責每日任務、番茄鐘、角色小屋與本機暫存。</p></article>
+        <article class="card"><h3>Web Dashboard</h3><p>電腦與平板網頁平台，負責長期趨勢、家庭庭院與團體管理。</p></article>
+        <article class="card"><h3>Firebase Auth</h3><p>確認每位登入使用者的身分，區分一般帳號、訪客與管理權限。</p></article>
+        <article class="card"><h3>Cloud Firestore &amp; Rules</h3><p>儲存帳號、任務、自律房與活動紀錄，並從資料庫層級限制存取權限。</p></article>
+        <article class="card"><h3>Cloud Functions &amp; Storage</h3><p>處理獎勵結算去重、關係異動與檔案規則（Storage 尚待專案計費啟用）。</p></article>
+        <article class="card"><h3>AI、健康與桌面裝置原型</h3><p>串接 Gemini AI、Apple Health／Health Connect 與 ESP32-S3 離線展示韌體。</p></article>
+      </div>
+    </section>
+
+    <!-- 2. 資料庫設計 -->
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">2. 簡化版資料庫關聯設計（ER 概念）</h2></div>
+      <div class="card">
+        <p style="margin-bottom:0.85rem;">
+          系統以 <strong>使用者（users）</strong> 為核心，透過唯一帳號編號（UID）連結各項紀錄與關係集合，讓手機與網頁端存取同一份資料：
+        </p>
+        <ul class="feature-list">
+          <li><strong>個人行為紀錄：</strong>使用者 1 對多連結「任務清單」、「每日摘要」、「專注與活動憑證（<code>activity_sessions</code>）」及「健康快照」。</li>
+          <li><strong>社交與關係連結：</strong>透過 <code>relationship_memberships</code>、<code>family_links</code>、<code>groups</code> 與 <code>rooms</code> 記錄好友、家庭與讀書會成員權限。</li>
+          <li><strong>遊戲化資產：</strong>記錄使用者已解鎖之「角色與道具」、「成就徽章」及「自律幣」帳本紀錄。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. 資料安全與隱私 -->
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">3. 資料安全與隱私設計</h2></div>
+      <div class="grid-3">
+        <article class="card-sage"><h3>身分驗證與隔離</h3><p>確認登入者身分，確保每位使用者只能修改自己的資料，管理權限欄位禁止客戶端自行變更。</p></article>
+        <article class="card-sage"><h3>家長與團體權限</h3><p>孩子與團員保有分享同意的開關，關閉分享即不再計入統計，也不暴露原始健康數據。</p></article>
+        <article class="card-sage"><h3>防重複計算與帳號管理</h3><p>每筆活動使用唯一編號去重，避免同一筆紀錄重複領幣；並規劃正式資料匯出與帳號刪除流程。</p></article>
+      </div>
+    </section>
+
+    <!-- 4. 研究評估方法 -->
+    <section class="section reveal">
+      <div class="section-header">
+        <h2 class="section-title">4. Nudge 研究評估架構（建議研究方法，並非已完成實驗結果）</h2>
+      </div>
+      <div class="grid-2" style="margin-bottom: 1.35rem;">
+        <article class="card">
+          <span class="status-badge status-verified">系統功能驗證（已執行）</span>
+          <h3>自動化測試與回歸檢查</h3>
+          <p style="margin-bottom:0.6rem;">
+            依據儲存庫 <code>2026-08-02-productization-status.md</code> 紀錄及目前 <code>test/</code> 目錄（共 135 支測試檔）：
+          </p>
+          <ul class="feature-list">
+            <li><strong>Flutter 單元與元件測試：</strong>124 項通過、0 失敗，<code>flutter analyze</code> 無警告。</li>
+            <li><strong>Root Node / Web 契約測試：</strong>79 項通過、0 失敗。</li>
+            <li><strong>Cloud Functions 測試：</strong>112 項中 91 項通過（21 項因需模擬器環境跳過）。</li>
+          </ul>
+        </article>
+
+        <article class="card-sage">
+          <span class="status-badge status-proto">未來使用者研究對照設計</span>
+          <h3>未來可進行的實驗分組比較</h3>
+          <p style="margin-bottom:0.6rem;">若未來進行正式使用者研究，可比較以下三組情境（仍須控制個體差異等干擾因素，不能僅憑相關性推論因果關係）：</p>
+          <ul class="feature-list">
+            <li>有遊戲化回饋與沒有遊戲化回饋的使用者。</li>
+            <li>有加入自律房與沒有加入自律房的使用者。</li>
+            <li>使用 Nudge 前後的任務完成情形。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>評估指標</th>
+              <th>衡量方式（建議研究方法）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>任務完成率</strong></td><td>已完成任務數 ÷ 有效任務總數</td></tr>
+            <tr><td><strong>平均每日專注時間</strong></td><td>有效專注總分鐘數 ÷ 觀察天數</td></tr>
+            <tr><td><strong>7 日留存率</strong></td><td>第 7 日仍有使用紀錄的人數 ÷ 初始使用者人數</td></tr>
+            <tr><td><strong>使用者滿意度</strong></td><td>五點量表問卷</td></tr>
+            <tr><td><strong>遊戲化參與程度</strong></td><td>獎勵領取、商城及角色功能使用紀錄</td></tr>
+            <tr><td><strong>系統可靠性</strong></td><td>功能測試、異常測試及回歸測試</td></tr>
+            <tr><td><strong>資料安全性</strong></td><td>未授權存取測試、資料隔離及權限驗證</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 5. 專題研究限制 -->
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">5. 專題研究限制（誠實盤點）</h2></div>
+      <div class="card">
+        <ul class="feature-list">
+          <li><strong>長期自律成效尚需使用者研究：</strong>目前已完成系統原型與自動化功能測試，尚未進行大規模受試者的長期追蹤實驗。</li>
+          <li><strong>正式生產環境尚未完全切換：</strong>Cloud Functions 部署、Cloud Storage 初始化與真實手機 App Attest／HealthKit 實機簽章驗收仍待後續環境升級完成。</li>
+          <li><strong>硬體裝置屬離線展示原型：</strong>ESP32 桌面專注裝置已完成軟體渲染與單元測試，實體接線與長時藍牙連線仍在持續驗證中。</li>
+          <li><strong>AI 建議與健康數據限制：</strong>不同穿戴裝置的健康紀錄存在誤差，且 AI 生成建議僅供參考，未必完全適合每位使用者。</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <a href="system08.htm" class="btn btn-secondary">← 上一頁：system08 Web Dashboard 管理平台</a>
+      <a href="index.htm" class="btn btn-primary">回到首頁：專題簡介 ↺</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 中原大學資訊管理學系 115 學年度畢業專題 B06 組《Nudge 輕推式自律養成平台》｜指導教授：吳岳穎 老師</p>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

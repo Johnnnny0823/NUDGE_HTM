@@ -3,24 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>系統展示 01：App 核心體驗｜【B06】Nudge</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <title>system01 系統總覽｜Nudge 輕推式自律養成平台</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
-
   <header class="site-header">
     <nav class="nav-container" aria-label="主導覽列">
       <a class="brand" href="index.htm">
-        <span class="brand-icon">
-          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
-        </span>
+        <span class="brand-icon"><img src="assets/images/branding/mascot-star.png" alt="Nudge Logo" /></span>
         <span class="brand-text">
-          <span class="brand-title">NUDGE</span>
-          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+          <span class="brand-title">Nudge 輕推式自律養成平台</span>
+          <span class="brand-sub">中原大學資訊管理學系｜專題組別 B06</span>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
@@ -29,112 +22,128 @@
       <ul class="nav-links">
         <li><a href="index.htm">專題簡介</a></li>
         <li><a href="team.htm">組員資料</a></li>
-        <li><a href="system01.htm" class="active">App 核心</a></li>
-        <li><a href="system02.htm">自律房與防弊</a></li>
-        <li><a href="system03.htm">Web 小鎮</a></li>
-        <li><a href="system04.htm">實體裝置</a></li>
+        <li><a href="system01.htm" class="active">系統總覽</a></li>
+        <li><a href="system02.htm">智慧任務</a></li>
+        <li><a href="system03.htm">專注計時</a></li>
+        <li><a href="system04.htm">健康生活</a></li>
+        <li><a href="system05.htm">AI 助手</a></li>
+        <li><a href="system06.htm">自律房</a></li>
+        <li><a href="system07.htm">角色養成</a></li>
+        <li><a href="system08.htm">Web 平台</a></li>
+        <li><a href="system09.htm">技術與研究</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section class="section reveal">
+    <section class="section reveal" style="margin-top:0;">
       <div class="section-header">
-        <h2 class="section-title">
-          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-          手機 App 核心體驗
-        </h2>
-        <span class="section-sub">像素小屋陪伴、日常任務安排、番茄鐘計時與夥伴升級</span>
+        <h1 class="section-title" style="font-size:2rem;">從一個目標開始，建立自己的成長循環。</h1>
+        <span class="section-sub">system01｜系統總覽</span>
       </div>
+      <p style="color: var(--ink-700);">
+        Nudge 把日常的任務規劃、專注計時、健康生活紀錄和朋友陪伴放進同一個系統裡。你不需要再為了記待辦事項、算讀書時間、看步數而打開三個不同的 App，每天的行動都會自動變成看得見的成長。
+      </p>
+    </section>
 
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">要解決的使用者問題</h2></div>
+      <div class="card-sage">
+        <p>
+          一般人使用自律工具時，常遇到「工具各自獨立、紀錄無法串聯」的問題：在筆記軟體打勾後，番茄鐘裡看不到進度；健康 App 記錄了睡眠與步數，卻不知道如何與今天的學習目標搭配。Nudge 透過統一的每日摘要，把這些片段接成一條清楚的成長路線。
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">實際系統操作畫面</h2></div>
       <div class="grid-2">
-        <article class="shot-card reveal">
-          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-1：Nudge 個人小屋首頁 — 進來就能看到夥伴、等級進度、自律幣與今天最優先的小目標">
-            <img src="assets/images/app-home.png" alt="Nudge 個人小屋首頁" />
-            <span class="zoom-hint">
-              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              點擊放大
-            </span>
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-1：Nudge App 個人小屋首頁，上方顯示等級與自律幣，中央夥伴提示今日最優先的小目標。">
+            <img src="assets/images/screenshots/app-home.png" alt="Nudge App 首頁畫面" />
+            <span class="zoom-hint">點擊放大</span>
           </button>
           <div class="shot-body">
-            <h3>1. 溫馨像素小屋與夥伴首頁</h3>
-            <p>
-              一打開 App 就會看到自己的星光木屋，上面清楚顯示目前的等級、經驗條和自律幣。畫面中間的像素夥伴會用對話框提醒你「今天最優先的一件事」，平常也能用賺到的金幣換家具或換角色，讓每天打開 App 像回家一樣輕鬆。
-            </p>
+            <h3>App 首頁：每天打開就知道下一步</h3>
+            <p>集中呈現目前等級、經驗條、自律幣餘額與今日優先委託，點一下下方分頁就能切換到任務、專注、自律房或同伴互動。</p>
           </div>
         </article>
 
-        <article class="shot-card reveal">
-          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-2：任務管理畫面 — 支援重要程度加權與健康數據自動打勾">
-            <img src="assets/images/app-tasks.png" alt="Nudge 任務管理畫面" />
-            <span class="zoom-hint">
-              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              點擊放大
-            </span>
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-2：Web Dashboard 像素小鎮，呈現電腦端的大螢幕探索與分析入口。">
+            <img src="assets/images/screenshots/web-town-desktop.png" alt="Web 像素小鎮畫面" />
+            <span class="zoom-hint">點擊放大</span>
           </button>
           <div class="shot-body">
-            <h3>2. 任務管理與健康自動打勾</h3>
-            <p>
-              除了每天要做的固定任務、有期限的作業報告，還能設定像「步行超過 6000 步」的健康任務——只要手機記錄到步數達標就會自動完成，不用手動回填。系統也會依任務重要程度算出今日自律分數，每天凌晨 5 點重新起算。
-            </p>
+            <h3>Web 像素小鎮：大螢幕回顧與管理</h3>
+            <p>App 負責每天的行動紀錄，Web 平台則提供長期趨勢回顧、家庭庭院鼓勵卡與團體讀書會管理，兩端共用同一份雲端資料。</p>
           </div>
         </article>
+      </div>
+    </section>
 
-        <article class="shot-card reveal">
-          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-3：專注計時與雲端結算 — 支援番茄鐘與白噪音，由雲端確認時間後發放獎勵">
-            <img src="assets/images/focus-result.png" alt="Nudge 專注完成畫面" />
-            <span class="zoom-hint">
-              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              點擊放大
-            </span>
-          </button>
-          <div class="shot-body">
-            <h3>3. 番茄鐘專注與環境白噪音</h3>
-            <p>
-              內建 25+5 分鐘、50+10 分鐘等番茄鐘模式，讀書時還能開啟雨聲、營火或溪流等白噪音幫忙靜心。每次專注結束後，系統會送到雲端核對實際經過的時間，確認沒問題後才會把自律幣和經驗值加進帳號裡。
-            </p>
-          </div>
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">簡化版系統運作流程</h2></div>
+      <div class="loop-steps" style="grid-template-columns: repeat(5, minmax(0, 1fr));">
+        <div class="loop-step"><span class="step-num">1</span><h3>使用者設定任務</h3><p>建立今日想完成的學習或生活目標</p></div>
+        <div class="loop-step"><span class="step-num">2</span><h3>執行與紀錄</h3><p>進行專注計時、完成任務或同步健康步數</p></div>
+        <div class="loop-step"><span class="step-num">3</span><h3>系統處理</h3><p>雲端核對時間與權重，防止重複計算</p></div>
+        <div class="loop-step"><span class="step-num">4</span><h3>回饋與成長</h3><p>取得自律分數、自律幣與角色經驗值</p></div>
+        <div class="loop-step"><span class="step-num">5</span><h3>查看分析結果</h3><p>在日報、週報與 Web 平台檢視長期變化</p></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">不同使用者角色與功能範圍</h2></div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>一般使用者／學生</h3>
+          <p>可使用完整的個人任務、番茄鐘、健康同步、自律房、好友互動、角色養成與個人週報分析。</p>
         </article>
+        <article class="card">
+          <h3>家長／守護者（Web 延伸）</h3>
+          <p>可在孩子明確同意的範圍內查看成長週報、寄送鼓勵卡與提議共同目標，但無法強迫孩子或偷改個人資料。</p>
+        </article>
+        <article class="card">
+          <h3>團體管理者（班級／讀書會）</h3>
+          <p>可建立團體挑戰、安排共讀時段與考試倒數模板，成員保有是否加入及是否公開成果摘要的決定權。</p>
+        </article>
+      </div>
+    </section>
 
-        <article class="shot-card reveal">
-          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-4：角色升級與三階進化 — 累積真實專注經驗，解鎖更帥氣的夥伴外觀">
-            <img src="assets/images/level-up.png" alt="Nudge 角色升級畫面" />
-            <span class="zoom-hint">
-              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              點擊放大
-            </span>
-          </button>
-          <div class="shot-body">
-            <h3>4. 角色升級與三階進化路線</h3>
-            <p>
-              每個角色都有「一階 → 二階 → 三階」的成長路線。商城裡只能買到一階的初始夥伴，二階跟三階一定要靠平常認真完成任務、累積專注經驗才能解鎖，不能直接花錢買，讓角色外觀真正代表你的努力成果。
-            </p>
-          </div>
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">具體使用情境與驗證狀態</h2></div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>具體使用情境</h3>
+          <p>
+            一位大學生早上打開 Nudge App 查看今日要讀的章節與 6,000 步目標；下午進圖書館開啟 25 分鐘專注並加入同學的自律房；晚上回家後打開電腦版 Web 平台，查看這週的專注時數累積並領取角色升級回饋。
+          </p>
+        </article>
+        <article class="card-sage">
+          <span class="status-badge status-verified">已實作並通過跨端契約測試</span>
+          <h3>已驗證成果與目前限制</h3>
+          <p>
+            App 與 Web 的主要介面、角色切換與雲端資料模型已實作並通過自動化測試；不過正式雲端 Functions 仍待專案升級方案後才能全面上線，目前以模擬器與測試環境驗證為主。
+          </p>
         </article>
       </div>
     </section>
 
     <div class="page-pager">
       <a href="team.htm" class="btn btn-secondary">← 上一頁：組員資料</a>
-      <a href="system02.htm" class="btn btn-primary">下一頁：自律房與防弊 →</a>
+      <a href="system02.htm" class="btn btn-primary">下一頁：system02 智慧任務管理 →</a>
     </div>
   </main>
 
   <footer class="site-footer">
-    <p>
-      © 2026 中原大學資訊管理學系 115 學年度畢業專題【B06】《Nudge 輕推式自律養成平台》｜
-      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
-    </p>
+    <p>© 2026 中原大學資訊管理學系 115 學年度畢業專題 B06 組《Nudge 輕推式自律養成平台》｜指導教授：吳岳穎 老師</p>
   </footer>
 
   <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
-    <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="" />
-      <p id="lightbox-caption" class="lightbox-caption"></p>
-    </div>
+    <div class="lightbox-content"><img id="lightbox-img" src="assets/images/branding/mascot-star.png" alt="系統畫面預覽" /><p id="lightbox-caption" class="lightbox-caption"></p></div>
   </div>
-
   <script src="assets/js/main.js"></script>
 </body>
 </html>

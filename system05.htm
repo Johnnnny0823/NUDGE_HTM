@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>system05 AI 自律助手｜Nudge 輕推式自律養成平台</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon"><img src="assets/images/branding/mascot-star.png" alt="Nudge Logo" /></span>
+        <span class="brand-text">
+          <span class="brand-title">Nudge 輕推式自律養成平台</span>
+          <span class="brand-sub">中原大學資訊管理學系｜專題組別 B06</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm">專題簡介</a></li>
+        <li><a href="team.htm">組員資料</a></li>
+        <li><a href="system01.htm">系統總覽</a></li>
+        <li><a href="system02.htm">智慧任務</a></li>
+        <li><a href="system03.htm">專注計時</a></li>
+        <li><a href="system04.htm">健康生活</a></li>
+        <li><a href="system05.htm" class="active">AI 助手</a></li>
+        <li><a href="system06.htm">自律房</a></li>
+        <li><a href="system07.htm">角色養成</a></li>
+        <li><a href="system08.htm">Web 平台</a></li>
+        <li><a href="system09.htm">技術與研究</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section reveal" style="margin-top:0;">
+      <div class="section-header">
+        <h1 class="section-title" style="font-size:2rem;">比起要求自己更努力，先找到適合自己的方法。</h1>
+        <span class="section-sub">system05｜AI 自律助手</span>
+      </div>
+      <p style="color: var(--ink-700);">
+        市面上的聊天機器人雖然回答彈性高，但如果不了解你這幾天實際做了多少事、睡得好不好，給出的建議往往太過空泛。Nudge 透過串接真實的每日摘要，讓 AI 助手根據你的生活紀錄提出做得到的微調整。
+      </p>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">AI 運作流程與使用者控制權</h2></div>
+      <div class="loop-steps" style="grid-template-columns: repeat(4, minmax(0, 1fr));">
+        <div class="loop-step"><span class="step-num">1</span><h3>使用者需求與紀錄</h3><p>整理過去 7 天的每日自律摘要</p></div>
+        <div class="loop-step"><span class="step-num">2</span><h3>AI 分析</h3><p>透過 Firebase AI（Gemini）尋找關聯</p></div>
+        <div class="loop-step"><span class="step-num">3</span><h3>產生建議</h3><p>輸出本週狀態、行為盲點與微行動</p></div>
+        <div class="loop-step"><span class="step-num">4</span><h3>使用者自行選擇</h3><p>系統不自動修改任務，由人決定是否採納</p></div>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">經程式碼查核之 AI 規格與實際限制</h2></div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>實際採用的模型與輸入資料</h3>
+          <ul class="feature-list">
+            <li><strong>採用服務：</strong>透過 <code>firebase_ai</code> 套件呼叫 Google Gemini（程式內設定為 <code>gemini-flash-latest</code>）。</li>
+            <li><strong>實際輸入資料：</strong>僅傳送彙整後的近 7 天每日摘要（任務完成數、專注分鐘、睡眠時數、步數、運動分鐘與自律分數）。</li>
+            <li><strong>實際產生結果：</strong>包含「本週自律綜合分析」、「隱藏行為盲點剖析」與「3 項下週微調行動建議」。</li>
+            <li><strong>是否自動執行：</strong>不會。AI 僅產生文字建議，所有任務增減與作息調整完全由使用者自行決定。</li>
+          </ul>
+        </article>
+
+        <article class="card-sage">
+          <span class="status-badge status-partial">已實作串接程式，依賴網路與 Firebase AI Logic 設定</span>
+          <h3>使用限制與誠實說明</h3>
+          <ul class="feature-list">
+            <li>AI 建議屬於自我管理輔助文字，不保證完全符合每位使用者的個別生活情境。</li>
+            <li>離線狀態或尚未在 Firebase 專案初始化 AI Logic 服務時，將無法取得線上模型回應，系統會顯示連線提示。</li>
+            <li>本頁面不提供偽造的 AI 對話截圖；實際畫面呈現方式可於啟動正式 Firebase AI 環境後進行即時操作展示。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <a href="system04.htm" class="btn btn-secondary">← 上一頁：system04 健康與生活管理</a>
+      <a href="system06.htm" class="btn btn-primary">下一頁：system06 社交互動與自律房 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 中原大學資訊管理學系 115 學年度畢業專題 B06 組《Nudge 輕推式自律養成平台》｜指導教授：吳岳穎 老師</p>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

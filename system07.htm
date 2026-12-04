@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>system07 遊戲化與角色養成｜Nudge 輕推式自律養成平台</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon"><img src="assets/images/branding/mascot-star.png" alt="Nudge Logo" /></span>
+        <span class="brand-text">
+          <span class="brand-title">Nudge 輕推式自律養成平台</span>
+          <span class="brand-sub">中原大學資訊管理學系｜專題組別 B06</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm">專題簡介</a></li>
+        <li><a href="team.htm">組員資料</a></li>
+        <li><a href="system01.htm">系統總覽</a></li>
+        <li><a href="system02.htm">智慧任務</a></li>
+        <li><a href="system03.htm">專注計時</a></li>
+        <li><a href="system04.htm">健康生活</a></li>
+        <li><a href="system05.htm">AI 助手</a></li>
+        <li><a href="system06.htm">自律房</a></li>
+        <li><a href="system07.htm" class="active">角色養成</a></li>
+        <li><a href="system08.htm">Web 平台</a></li>
+        <li><a href="system09.htm">技術與研究</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section reveal" style="margin-top:0;">
+      <div class="section-header">
+        <h1 class="section-title" style="font-size:2rem;">每一次努力，都能成為角色成長的一部分。</h1>
+        <span class="section-sub">system07｜遊戲化與角色養成</span>
+      </div>
+      <p style="color: var(--ink-700);">
+        Nudge 將日常自律行為與遊戲化回饋結合，讓完成任務不只是勾選一個待辦事項，也能成為角色成長的一部分。使用者透過完成目標累積獎勵，並依照自己的喜好打造虛擬角色，讓努力的過程更具參與感。
+      </p>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">角色與獎勵互動預覽</h2></div>
+      <div class="grid-2" style="align-items:center;">
+        <div class="card" style="text-align:center;">
+          <img id="avatar-preview-img" src="assets/images/branding/mascot-star.png" alt="虛擬角色預覽" style="width:168px;height:168px;image-rendering:pixelated;object-fit:contain;margin-bottom:0.85rem;" />
+          <h3 id="avatar-preview-name" style="justify-content:center;">星辰旅人系列（初始夥伴）</h3>
+          <p id="avatar-preview-desc" style="margin:0 auto 1rem;">透過完成每日任務與專注累積經驗，從第一階逐步進化至第三階。</p>
+          <div class="tab-buttons" style="justify-content:center;margin-bottom:0;">
+            <button type="button" class="tab-btn active" data-avatar-src="assets/images/branding/mascot-star.png" data-avatar-name="星辰旅人系列（初始夥伴）" data-avatar-desc="透過完成每日任務與專注累積經驗，從第一階逐步進化至第三階。">夥伴 A</button>
+            <button type="button" class="tab-btn" data-avatar-src="assets/images/branding/char-1.png" data-avatar-name="探索夥伴造型 B" data-avatar-desc="可使用日常累積之自律幣於造型商城兌換第一階角色與小屋背景。">夥伴 B</button>
+            <button type="button" class="tab-btn" data-avatar-src="assets/images/branding/char-2.png" data-avatar-name="探索夥伴造型 C" data-avatar-desc="角色成長與經驗值完全來自個人真實自律紀錄，不開放付費直購進階階級。">夥伴 C</button>
+          </div>
+        </div>
+
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 7-1：角色升級畫面 — 累積經驗值提升等級（系統設定最高等級為 Lv. 60）。">
+            <img src="assets/images/screenshots/level-up.png" alt="角色升級畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>實際獎勵與角色成長規則</h3>
+            <ul class="feature-list">
+              <li><strong>自律幣取得：</strong>依每日加權分數達 20/40/60/80/100 分各得 3 枚（每日上限 15 枚），加上期限任務提前完成獎勵。</li>
+              <li><strong>經驗值來源：</strong>每日分數經驗上限 400 EXP，加上專注／睡眠／步數／運動自動追蹤加成上限 100 EXP（最高 Lv. 60）。</li>
+              <li><strong>商城與進化規則：</strong>商城僅販售「第一階（Starter）」角色與小屋裝飾；二階與三階必須靠經驗與等級解鎖，絕不提供付費數值優勢。</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <a href="system06.htm" class="btn btn-secondary">← 上一頁：system06 社交互動與自律房</a>
+      <a href="system08.htm" class="btn btn-primary">下一頁：system08 Web Dashboard 管理平台 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 中原大學資訊管理學系 115 學年度畢業專題 B06 組《Nudge 輕推式自律養成平台》｜指導教授：吳岳穎 老師</p>
+  </footer>
+
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
+    <div class="lightbox-content"><img id="lightbox-img" src="assets/images/branding/mascot-star.png" alt="系統畫面預覽" /><p id="lightbox-caption" class="lightbox-caption"></p></div>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

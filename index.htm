@@ -3,24 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>【B06】Nudge 輕推式自律養成平台｜中原大學資管系 115 學年度畢業專題</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <title>Nudge 輕推式自律養成平台｜中原大學資管系 115 學年度畢業專題 B06</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
-
   <header class="site-header">
     <nav class="nav-container" aria-label="主導覽列">
       <a class="brand" href="index.htm">
         <span class="brand-icon">
-          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
+          <img src="assets/images/branding/mascot-star.png" alt="Nudge Logo" />
         </span>
         <span class="brand-text">
-          <span class="brand-title">NUDGE</span>
-          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+          <span class="brand-title">Nudge 輕推式自律養成平台</span>
+          <span class="brand-sub">中原大學資訊管理學系｜專題組別 B06</span>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
@@ -29,255 +24,517 @@
       <ul class="nav-links">
         <li><a href="index.htm" class="active">專題簡介</a></li>
         <li><a href="team.htm">組員資料</a></li>
-        <li><a href="system01.htm">App 核心</a></li>
-        <li><a href="system02.htm">自律房與防弊</a></li>
-        <li><a href="system03.htm">Web 小鎮</a></li>
-        <li><a href="system04.htm">實體裝置</a></li>
+        <li><a href="system01.htm">系統總覽</a></li>
+        <li><a href="system02.htm">智慧任務</a></li>
+        <li><a href="system03.htm">專注計時</a></li>
+        <li><a href="system04.htm">健康生活</a></li>
+        <li><a href="system05.htm">AI 助手</a></li>
+        <li><a href="system06.htm">自律房</a></li>
+        <li><a href="system07.htm">角色養成</a></li>
+        <li><a href="system08.htm">Web 平台</a></li>
+        <li><a href="system09.htm">技術與研究</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <!-- Hero Section -->
+    <!-- Section 01: Hero -->
     <section class="hero reveal">
       <div>
-        <h1><span class="accent-word">Nudge</span> 輕推式自律養成平台</h1>
+        <h1>Nudge 輕推式自律養成平台</h1>
+        <p class="tagline">每一個小行動，都是更好的開始。</p>
         <p class="lead">
-          <strong>讓每一分努力不只被記錄，也能被清楚看見。</strong><br />
-          把<strong>手機 App</strong>、<strong>網頁版像素小鎮</strong>、<strong>AI 自律導師</strong>和<strong>桌面專注小裝置</strong>串在一起。我們不靠高壓打卡或懲罰，而是用溫柔提醒、朋友陪伴與可愛角色成長，陪你一步一步把好習慣養成生活日常。
+          從任務規劃、專注學習到健康生活，讓自律不再只是意志力，而是每天都能累積的成長。
         </p>
+        <div class="hero-meta">
+          <span class="meta-pill">中原大學資訊管理學系</span>
+          <span class="meta-pill">專題組別 B06</span>
+          <span class="meta-pill">指導教授：吳岳穎 老師</span>
+        </div>
         <div class="hero-actions">
-          <a href="system01.htm" class="btn btn-primary">看系統畫面展示 →</a>
-          <a href="team.htm" class="btn btn-secondary">認識 B06 團隊（6 位成員）</a>
-          <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener" class="btn btn-secondary">GitHub 原始碼</a>
+          <a href="system01.htm" class="btn btn-primary">探索系統 →</a>
+          <a href="team.htm" class="btn btn-secondary">認識團隊</a>
         </div>
       </div>
 
-      <div class="hero-stage">
-        <div class="mascot-card">
-          <div id="mascot-bubble" class="speech-bubble">今天只要完成一小步，就是前進。</div>
-          <img id="mascot-sprite" class="mascot-sprite" src="assets/avatars/character_0.png" alt="Nudge 夥伴角色" title="點擊角色切換每日輕推語錄" />
-          <div class="mascot-hint">點擊角色切換每日輕推語錄</div>
+      <div class="hero-devices">
+        <div class="desktop-frame">
+          <div class="desktop-bar">
+            <span class="desktop-dot"></span><span class="desktop-dot"></span><span class="desktop-dot"></span>
+          </div>
+          <img src="assets/images/screenshots/web-town-desktop.png" alt="Nudge Web Dashboard 像素小鎮真實畫面" />
+        </div>
+        <div class="phone-frame">
+          <img src="assets/images/screenshots/app-home.png" alt="Nudge 手機 App 首頁真實畫面" />
         </div>
       </div>
     </section>
 
-    <!-- 1. 專題緣起 -->
+    <!-- Section 02: 專題緣起 -->
     <section class="section reveal" id="origin">
       <div class="section-header">
         <h2 class="section-title">
-          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
-          專題緣起
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          為什麼我們需要 Nudge？
         </h2>
-        <span class="section-sub">為什麼大家常常立了目標，卻撐不過一個星期？</span>
       </div>
-
-      <div class="origin-split">
-        <article class="origin-prose">
-          <div>
-            <h3>工具太多太分散，做完了也沒有成就感</h3>
-            <p>
-              很多同學在開學或考前都會想早睡、多讀書、多運動，也下載過待辦清單、番茄鐘和健康紀錄 App。但問題是這些工具各做各的：清單打完勾就沒了、番茄鐘不知道和今天的任務有什麼關係、手機裡的睡眠和步數也只是「看看而已」。少了即時回饋，又沒有人一起努力，很容易幾天後就默默放棄。
-            </p>
-          </div>
-          <div>
-            <h3>用「輕推與陪伴」取代「逼迫與監控」</h3>
-            <p>
-              我們把專題取名為 <strong>Nudge（輕推一下）</strong>，就是希望不靠責備或「漏一天就歸零」的懲罰，而是用剛剛好的提醒、看得到的進步與朋友的陪伴，慢慢推自己往前走。另外我們也做了<strong>桌面專注小裝置</strong>，讓你在書桌前不用拿起手機就能開始計時，少掉滑手機分心的機會。
-            </p>
-          </div>
+      <div class="card" style="margin-bottom: 1.5rem;">
+        <p>
+          我們經常為自己設定讀書、運動或生活目標，卻容易因為拖延、缺乏動力，或無法持續追蹤進度，而在執行過程中逐漸放棄。現有的任務管理、專注計時及健康紀錄工具，往往各自提供不同功能，使用者需要在多個應用程式之間切換，才能完整掌握自己的生活與學習狀況。因此，我們希望透過 Nudge，將任務管理、專注紀錄、健康資料、社交支持及遊戲化回饋整合在同一個平台，讓使用者更容易從設定目標走向實際行動，並逐步建立適合自己的生活習慣。
+        </p>
+      </div>
+      <div class="grid-4">
+        <article class="card-sage">
+          <h3>方向分散</h3>
+          <p>想做的事情很多，卻不知道從哪裡開始。</p>
         </article>
-
-        <aside class="card-parchment" style="display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem;">
-          <div>
-            <h3>
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-              Nudge 的三大設計巧思
-            </h3>
-            <ul class="feature-list">
-              <li><strong>功能串在一起：</strong>任務、專注時間、走路睡覺與桌面裝置，全部自動彙整成同一份每日紀錄。</li>
-              <li><strong>努力看得到回饋：</strong>完成日常行動就能拿分數、自律幣與徽章，還能讓像素夥伴升級長大。</li>
-              <li><strong>從個人延伸到社群：</strong>可以自己用，也能找朋友開自律房、讓家長看週報，或讓老師帶班級挑戰。</li>
-            </ul>
-          </div>
-          <p style="font-size: 0.88rem; border-top: 1px solid rgba(52,38,92,0.16); padding-top: 0.85rem;">
-            貼心設計：每天凌晨 5 點才算新的一天，夜貓子讀書也不用擔心半夜紀錄被切斷。
-          </p>
-        </aside>
+        <article class="card-sage">
+          <h3>難以持續</h3>
+          <p>設定了目標，卻因為忙碌或疲累而很難持續執行。</p>
+        </article>
+        <article class="card-sage">
+          <h3>紀錄零碎</h3>
+          <p>健康與學習紀錄分散在不同軟體，難以一起回顧。</p>
+        </article>
+        <article class="card-sage">
+          <h3>缺乏支持</h3>
+          <p>缺乏陪伴與正向回饋，獨自堅持容易失去動力。</p>
+        </article>
       </div>
     </section>
 
-    <!-- 2. 專題特色 -->
+    <!-- Section 03: 我們的解決方案 -->
+    <section class="section reveal" id="solution">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+          讓自律形成一個持續成長的循環。
+        </h2>
+      </div>
+      <p style="color: var(--ink-700); margin-bottom: 1rem;">
+        Nudge 不只是記錄完成了多少事情，而是希望讓使用者看見每一次努力，並透過持續累積的紀錄與回饋，找到適合自己的自律方式。
+      </p>
+      <div class="loop-steps">
+        <div class="loop-step">
+          <span class="step-num">1</span>
+          <h3>設定目標</h3>
+          <p>建立手動、期限型或健康連動任務</p>
+        </div>
+        <div class="loop-step">
+          <span class="step-num">2</span>
+          <h3>執行任務</h3>
+          <p>透過番茄鐘計時或進入自律房專注</p>
+        </div>
+        <div class="loop-step">
+          <span class="step-num">3</span>
+          <h3>紀錄行為</h3>
+          <p>整合任務完成與健康步數、睡眠數據</p>
+        </div>
+        <div class="loop-step">
+          <span class="step-num">4</span>
+          <h3>獲得回饋</h3>
+          <p>依權重算分並取得自律幣與角色經驗</p>
+        </div>
+        <div class="loop-step">
+          <span class="step-num">5</span>
+          <h3>回顧與調整</h3>
+          <p>在 Web 平台查看趨勢與 AI 建議</p>
+        </div>
+        <div class="loop-step">
+          <span class="step-num">6</span>
+          <h3>下一個目標</h3>
+          <p>依實際生活節奏調整明日與下週計畫</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: 專題特色與資管三大核心亮點 -->
     <section class="section reveal" id="features">
       <div class="section-header">
         <h2 class="section-title">
           <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-          專題特色
+          專題特色與資訊管理核心亮點
         </h2>
-        <span class="section-sub">好用、公平、不製造壓力的全能自律夥伴</span>
+        <span class="section-sub">從資訊管理學系視角出發，結合「流程整合、行為設計、資料應用」</span>
       </div>
 
-      <div class="features-layout">
-        <article class="feature-spotlight">
-          <div>
-            <h3>
-              <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              雲端把關不作弊，還有 AI 懂你的狀態
-            </h3>
-            <p style="color: var(--text-muted); margin-top: 0.75rem;">
-              為了讓獎勵真的有價值，所有分數和自律幣都由雲端伺服器統一計算與把關，不能自己改時間或重複刷分；同時我們也接入了 <strong>Google Gemini AI 自律導師</strong>，直接看你這幾天的真實表現給建議。
-            </p>
-            <ul class="feature-list" style="color: var(--text-muted); margin-top: 1rem;">
-              <li><strong>不重複領獎：</strong>同一筆專注或步數可以同時幫多個自律房加分，但個人金幣只發一次。</li>
-              <li><strong>AI 貼心健檢：</strong>根據近 7 天的任務完成率、睡眠與專注分鐘，給出做得到的小建議。</li>
-              <li><strong>角色靠努力進化：</strong>二階、三階造型不能花錢直接買，一定要靠自己累積經驗才能解鎖。</li>
-            </ul>
+      <!-- 優先呈現的三個資管亮點 -->
+      <div class="grid-3" style="margin-bottom: 1.75rem;">
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="亮點 01｜整合式自律管理：App 首頁串聯任務、專注與回饋流程。">
+            <img src="assets/images/screenshots/app-home.png" alt="Nudge 整合式自律管理畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>01｜整合式自律管理</h3>
+            <p>不只是番茄鐘或待辦清單，而是將目標設定、行為執行、資料紀錄及回饋形成完整流程。</p>
           </div>
-          <a href="system02.htm" class="btn btn-secondary" style="align-self: flex-start;">看自律房與防弊設計 →</a>
         </article>
 
-        <div class="feature-stack">
-          <article class="feature-row">
-            <div class="feature-icon-box">
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <div>
-              <h3>關心但不監控：把隱私權還給使用者</h3>
-              <p>家長可以寄鼓勵卡片、提議共同目標，但看得到哪些進度由孩子自己勾選決定；加入團體挑戰也能隨時取消分享成果，不怕被強迫公開。</p>
-            </div>
-          </article>
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="亮點 02｜行為設計與遊戲化：透過角色成長與同儕支持提供持續參與誘因。">
+            <img src="assets/images/screenshots/level-up.png" alt="Nudge 行為設計與遊戲化畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>02｜行為設計與遊戲化</h3>
+            <p>將資訊科技與使用者行為結合，探討如何透過獎勵、角色成長與同儕支持，提供持續參與的誘因。</p>
+          </div>
+        </article>
 
-          <article class="feature-row">
-            <div class="feature-icon-box">
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
-            </div>
-            <div>
-              <h3>手機負責行動，網頁負責回顧</h3>
-              <p>平常用手機 App 記任務、開番茄鐘、同步蘋果或安卓健康數據；週末打開電腦版「像素小鎮」，用大螢幕看長期趨勢、壓力雷達與時光膠囊。</p>
-            </div>
-          </article>
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="亮點 03｜資料整合與分析：App、Web Dashboard 與健康資料的跨端整合與應用。">
+            <img src="assets/images/screenshots/web-trends.png" alt="Nudge 資料整合與分析畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>03｜資料整合與分析</h3>
+            <p>透過 App、Web Dashboard、健康資料及雲端服務，展現資訊管理領域重視的資料蒐集、整合、管理及應用能力。</p>
+          </div>
+        </article>
+      </div>
 
-          <article class="feature-row">
-            <div class="feature-icon-box">
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
-            </div>
-            <div>
-              <h3>桌面實體小裝置，專心不再滑手機</h3>
-              <p>做了一個擺在書桌上的圓形螢幕小裝置，轉一下旋鈕就能選房間開始計時，沒連網路也能先記在裝置裡，連上手機再自動補傳。</p>
-            </div>
-          </article>
-        </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="status-badge status-verified">已實作並通過單元測試</span>
+          <h3>特色一：整合式任務與專注管理</h3>
+          <p>將待辦事項、番茄鐘專注時間與每日完成紀錄連結，使使用者能在同一個平台安排及追蹤每日目標。</p>
+        </article>
+        <article class="card">
+          <span class="status-badge status-partial">已實作，待實機授權驗收</span>
+          <h3>特色二：健康與生活資料整合</h3>
+          <p>透過支援的 Apple Health 與 Android Health Connect 資料來源，讓使用者回顧步數、睡眠與運動狀態，而非只關注任務數量。</p>
+        </article>
+        <article class="card">
+          <span class="status-badge status-partial">已串接原型，依賴雲端金鑰</span>
+          <h3>特色三：AI 個人化輔助</h3>
+          <p>透過 Firebase AI Logic（Gemini）讀取近七日摘要，在獲得使用者觸發時提供自律分析與微行動建議，建議僅供參考不自動執行。</p>
+        </article>
+        <article class="card">
+          <span class="status-badge status-verified">已實作，含權限與審核規則</span>
+          <h3>特色四：社交支持與自律房</h3>
+          <p>讓具有共同目標的使用者透過好友系統與自律房一起參與、互相鼓勵，降低獨自執行目標時的孤立感。</p>
+        </article>
+        <article class="card">
+          <span class="status-badge status-verified">已實作，含商城與三階進化</span>
+          <h3>特色五：遊戲化正向回饋</h3>
+          <p>將任務與自律行為連結至角色養成、自律幣與成就徽章，讓原本抽象的努力能夠以更具體的方式呈現。</p>
+        </article>
+        <article class="card">
+          <span class="status-badge status-verified">已實作雙端，持續整合驗收中</span>
+          <h3>特色六：跨平台紀錄與分析</h3>
+          <p>結合 Flutter 行動應用程式與 Web 管理介面，提供日常操作、歷史紀錄與長期趨勢分析等不同使用情境。</p>
+        </article>
       </div>
     </section>
 
-    <!-- 3. 系統總覽與架構 -->
-    <section class="section reveal" id="architecture">
-      <div class="section-header">
-        <h2 class="section-title">
-          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
-          系統怎麼運作？
-        </h2>
-        <span class="section-sub">手機、網頁、健康數據、AI 與桌面小裝置全部互通</span>
-      </div>
-      <div class="card">
-        <p>
-          不管是從手機 App、電腦網頁、蘋果／安卓健康資料，還是書桌上的實體小裝置開始專注，所有紀錄都會送到同一套雲端資料庫裡保存與算分，不用擔心換個裝置資料就不見。
-        </p>
-        <div class="arch-diagram">
-          <div class="arch-node">
-            <span class="node-badge">手機端</span>
-            <h4>Flutter App</h4>
-            <p>每天看任務、開番茄鐘、養像素夥伴、跟朋友一起在自律房打氣</p>
-          </div>
-          <div class="arch-node">
-            <span class="node-badge">健康與 AI</span>
-            <h4>健康同步 &amp; Gemini</h4>
-            <p>自動帶入走路步數與睡眠時間，AI 幫你看這週狀況給建議</p>
-          </div>
-          <div class="arch-node core">
-            <span class="node-badge">雲端核心</span>
-            <h4>Firebase 雲端帳本</h4>
-            <p>帳號登入、權限保護、防止重複刷分、統一結算自律幣與經驗值</p>
-          </div>
-          <div class="arch-node">
-            <span class="node-badge">電腦端</span>
-            <h4>Web 像素小鎮</h4>
-            <p>大螢幕看月度趨勢、家庭庭院送鼓勵卡、班級讀書會挑戰管理</p>
-          </div>
-          <div class="arch-node">
-            <span class="node-badge">硬體端</span>
-            <h4>ESP32 專注小裝置</h4>
-            <p>圓形螢幕配旋鈕與燈條，藍牙連手機，離線計時也能自動補傳</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. 專題貢獻 -->
+    <!-- Section 05: 專題貢獻 -->
     <section class="section reveal" id="contributions">
       <div class="section-header">
         <h2 class="section-title">
           <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
           專題貢獻
         </h2>
-        <span class="section-sub">這套系統對學術研究與實際生活能帶來什麼幫助？</span>
+        <span class="section-sub">從同一項系統功能的「實務解決問題」與「學術研究原型」雙視角切入</span>
       </div>
+
+      <div class="data-table-wrap" style="margin-bottom: 1.5rem;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>系統功能</th>
+              <th>實務界貢獻（解決什麼實際問題）</th>
+              <th>學術界貢獻（提供什麼研究方法或觀察原型）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>加權任務評分</strong></td>
+              <td>協助使用者掌握不同任務的完成情形</td>
+              <td>提供自律行為量化的實作方法（<code>_weightedTaskScore</code>）</td>
+            </tr>
+            <tr>
+              <td><strong>專注計時</strong></td>
+              <td>協助安排學習與工作時間，減少分心</td>
+              <td>提供時間投入與行為紀錄的結構化研究資料</td>
+            </tr>
+            <tr>
+              <td><strong>健康資料整合</strong></td>
+              <td>集中回顧睡眠、步數及運動生活狀態</td>
+              <td>提供健康行為與自律表現的共同觀察基礎</td>
+            </tr>
+            <tr>
+              <td><strong>自律房</strong></td>
+              <td>提供同儕陪伴、共同目標及鼓勵互動</td>
+              <td>提供研究社交支持與持續參與誘因的實驗環境</td>
+            </tr>
+            <tr>
+              <td><strong>角色養成</strong></td>
+              <td>提供完成目標後的可見正向回饋</td>
+              <td>提供遊戲化獎勵機制與進化規則的實驗原型</td>
+            </tr>
+            <tr>
+              <td><strong>AI 助手</strong></td>
+              <td>協助使用者依近況規劃及微調目標</td>
+              <td>提供個人化行為建議與人機互動的研究場景</td>
+            </tr>
+            <tr>
+              <td><strong>Web Dashboard</strong></td>
+              <td>降低歷史資料整理與長期回顧的負擔</td>
+              <td>提供多面向行為資料的視覺化分析介面</td>
+            </tr>
+            <tr>
+              <td><strong>權限與隱私管理</strong></td>
+              <td>保護個人、家庭與健康敏感紀錄</td>
+              <td>提供多角色行為管理系統的安全與授權設計案例</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
       <div class="grid-2">
-        <article class="card-parchment">
-          <h3>
-            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-            對學術界之貢獻
-          </h3>
+        <article class="card-forest">
+          <h3>學術界貢獻核心摘要</h3>
           <ul class="feature-list">
             <li>
-              <strong>示範「不懲罰」的習慣養成方法：</strong>打破傳統軟體「漏一天就歸零」的壓力設計，改用溫柔的恢復步驟與成長累積，提供數位健康領域一個降低焦慮的實作案例。
+              <strong>整合式行為研究原型：</strong>將任務、專注、健康與社交資料匯流至統一結構（<code>DailySummary</code>），作為探討多項行為因素關聯性的實作基礎。
             </li>
             <li>
-              <strong>驗證「關心與隱私並存」的權限設計：</strong>實作讓孩子與團員能自己決定要分享多少資料的機制，證明師長或家長不用監控細節也能給予有效支持。
-            </li>
-            <li>
-              <strong>建立跨裝置防弊的資料架構：</strong>提出結合離線暫存、唯一編號去重與雲端統一算分的流程，可作為未來多人互動或軟硬整合系統的架構參考。
+              <strong>可觀察的量化與獎勵規則：</strong>透過 0–100 分加權評分與 20/40/60/80/100 分自律幣門檻，提供未來驗證遊戲化與持續使用意願的實驗環境。
             </li>
           </ul>
         </article>
 
-        <article class="card-parchment">
-          <h3>
-            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-            對實務界之貢獻
-          </h3>
+        <article class="card">
+          <h3>實務界貢獻核心摘要</h3>
           <ul class="feature-list">
             <li>
-              <strong>可直接延伸的跨平台產品原型：</strong>從手機 App、網頁端到雲端後台都已完整串通，未來可直接應用於校園讀書會、補習班管理或企業健康促進活動。
+              <strong>降低日常切換與整理負擔：</strong>在單一平台完成目標規劃、專注計時與健康同步，並以凌晨 05:00 換日邏輯貼合學生作息。
             </li>
             <li>
-              <strong>解決健康與遊戲化獎勵的作弊問題：</strong>透過伺服器時間檢核與每日上限控管，避免使用者靠改手機時間或重複同步來刷金幣，讓獎勵制度維持長期公平。
-            </li>
-            <li>
-              <strong>低成本打造「不滑手機」的專注環境：</strong>用平價的 ESP32 開發板就能做出專屬桌面計時器，為教育科技與智慧生活周邊提供實用的軟硬整合範例。
+              <strong>兼顧陪伴與隱私的安全架構：</strong>提供讀書會與親子互動工具，同時透過分級同意與雲端防重複計算機制保護個人資料。
             </li>
           </ul>
         </article>
       </div>
     </section>
 
+    <!-- Section 06: 研究與開發方法 -->
+    <section class="section reveal" id="methodology">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          研究與開發方法
+        </h2>
+        <span class="section-sub">七階段開發流程與對應佐證資料</span>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <h3>1. 需求分析</h3>
+          <p>整理學生與年輕族群自律痛點，定義功能優先級（表 2-6、2-7）。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>2. 文獻與市場調查</h3>
+          <p>參考 MODA／TWNIC 報告與 Todoist、Forest、Habitica、Finch 競品比較。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>3. 系統設計</h3>
+          <p>完成使用者流程圖、系統分層架構、Firestore 資料模型與 ERD。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>4. 原型開發</h3>
+          <p>實作 Flutter 行動端介面、Web 像素小鎮與 ESP32-S3 硬體展示韌體。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>5. 功能整合</h3>
+          <p>串接 Firebase Auth、Firestore、HealthKit／Health Connect 與 Gemini AI。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>6. 系統測試</h3>
+          <p>撰寫 135 支 Dart 測試與 Web／Cloud Functions 自動化回歸測試。</p>
+        </div>
+        <div class="timeline-item">
+          <h3>7. 回饋與修正</h3>
+          <p>依初賽評審回饋補齊跨端帳本去重、角色權限分離與隱私控制。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 07: 專題成果與數據 -->
+    <section class="section reveal" id="metrics">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+          專題成果與數據
+        </h2>
+        <span class="section-sub">所有統計數字皆附專案內實際來源，不含未經證實之成效宣稱</span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-value">B 組第 3 名</div>
+          <div class="stat-label">114 學年第 2 學期專題初賽</div>
+          <div class="stat-source">來源：中原資管系校內專題初賽成績公告</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">6 位成員</div>
+          <div class="stat-label">跨企管與資管系合作團隊</div>
+          <div class="stat-source">來源：B06 畢業專題計畫書封面名單</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">2 大平台 + 1 原型</div>
+          <div class="stat-label">App、Web 與 ESP32 桌面裝置</div>
+          <div class="stat-source">來源：GitHub main 分支程式碼結構</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">135 支測試檔</div>
+          <div class="stat-label">2026-08 回歸測試 294 項通過</div>
+          <div class="stat-source">來源：test/ 目錄及 2026-08-02 驗收紀錄</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 08: 系統畫面預覽 -->
+    <section class="section reveal" id="preview">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          系統畫面預覽
+        </h2>
+        <span class="section-sub">點擊各項功能卡片前往對應系統介紹頁（system01 ~ system09）</span>
+      </div>
+      <div class="grid-3">
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="任務管理畫面（system02.htm）">
+            <img src="assets/images/screenshots/app-tasks.png" alt="任務管理畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>智慧任務管理</h3>
+            <p>支援固定、期限與健康自動追蹤任務，依權重計算今日自律分數。</p>
+            <a href="system02.htm" class="btn btn-secondary" style="margin-top:0.85rem;">前往 system02 →</a>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="專注計時與結算畫面（system03.htm）">
+            <img src="assets/images/screenshots/focus-result.png" alt="專注計時畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>專注計時與紀錄</h3>
+            <p>提供番茄鐘節奏與白噪音，並可搭配 ESP32 桌面裝置原型進行計時。</p>
+            <a href="system03.htm" class="btn btn-secondary" style="margin-top:0.85rem;">前往 system03 →</a>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="同儕自律房畫面（system06.htm）">
+            <img src="assets/images/screenshots/app-roomdetail.png" alt="自律房畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>社交互動與自律房</h3>
+            <p>建立讀書、運動或早睡共同目標房間，與夥伴互相打氣。</p>
+            <a href="system06.htm" class="btn btn-secondary" style="margin-top:0.85rem;">前往 system06 →</a>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="角色升級與養成畫面（system07.htm）">
+            <img src="assets/images/screenshots/level-up.png" alt="角色養成畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>遊戲化與角色養成</h3>
+            <p>累積自律分數與經驗值，解鎖角色三階進化與圖鑑故事。</p>
+            <a href="system07.htm" class="btn btn-secondary" style="margin-top:0.85rem;">前往 system07 →</a>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="Web Dashboard 行動年鑑畫面（system08.htm）">
+            <img src="assets/images/screenshots/web-trends.png" alt="Web Dashboard 畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>Web Dashboard 管理平台</h3>
+            <p>在大螢幕回顧長期趨勢、家庭庭院鼓勵卡與團體會館挑戰。</p>
+            <a href="system08.htm" class="btn btn-secondary" style="margin-top:0.85rem;">前往 system08 →</a>
+          </div>
+        </article>
+
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="個人小屋首頁與系統總覽（system01.htm）">
+            <img src="assets/images/screenshots/app-home.png" alt="App 首頁畫面" />
+            <span class="zoom-hint">點擊放大</span>
+          </button>
+          <div class="shot-body">
+            <h3>系統總覽／健康與 AI／技術架構</h3>
+            <p>探索完整運作流程，或深入了解健康整合、AI 助手與技術研究限制。</p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.85rem;">
+              <a href="system01.htm" class="btn btn-secondary">總覽</a>
+              <a href="system04.htm" class="btn btn-secondary">健康</a>
+              <a href="system05.htm" class="btn btn-secondary">AI</a>
+              <a href="system09.htm" class="btn btn-secondary">架構</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 09: 競賽歷程與未來展望 -->
+    <section class="section reveal" id="roadmap">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          競賽歷程與未來展望
+        </h2>
+        <span class="section-sub">明確區分已完成里程碑與未來規劃</span>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>專題歷程（已完成與進行中）</h3>
+          <ul class="feature-list">
+            <li><strong>專題發想與計畫書完成：</strong>確立「輕推式自律」核心理念與市場定位。</li>
+            <li><strong>系統原型開發：</strong>完成 Flutter App、Web Dashboard 與 Firebase 雲端架構原型。</li>
+            <li><strong>初賽成果（已獲獎）：</strong>獲得 114 學年度第 2 學期校內資訊管理專題初賽 <strong>B 組第三名</strong>。</li>
+            <li><strong>功能改良（進行中）：</strong>強化雲端獎勵帳本、家庭／團體權限分離與 ESP32 桌面計時器原型。</li>
+            <li><strong>複賽與最終成果（待舉行）：</strong>預定於 2026 年 12 月 12 日參加 115 學年度畢業專題競賽，並於 12 月 30 日前完成線上成果繳交。</li>
+          </ul>
+        </article>
+
+        <article class="card-sage">
+          <h3>未來研究與開發方向（尚未正式完成）</h3>
+          <ul class="feature-list">
+            <li>進行更完整的長期使用者研究，評估真實留存率與任務完成率變化。</li>
+            <li>依不同族群作息持續調整個人化自律建議。</li>
+            <li>完成穿戴式裝置與 ESP32 桌面專注裝置的實機長時連線驗證。</li>
+            <li>進一步完善跨平台資料同步與正式生產環境部署（Blaze／App Attest）。</li>
+            <li>比較不同遊戲化機制對長期使用意願的影響。</li>
+            <li>持續強化個人隱私保護與系統安全稽核。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <div class="page-pager">
-      <span class="section-sub">中原大學資訊管理學系 115 學年度畢業專題【B06】— Nudge</span>
+      <span class="section-sub">Nudge 畢業專題成果網站｜組別 B06</span>
       <a href="team.htm" class="btn btn-primary">下一頁：組員資料 →</a>
     </div>
   </main>
 
   <footer class="site-footer">
     <p>
-      © 2026 中原大學資訊管理學系 115 學年度畢業專題【B06】《Nudge 輕推式自律養成平台》｜
-      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
+      © 2026 中原大學資訊管理學系 115 學年度畢業專題 B06 組《Nudge 輕推式自律養成平台》｜
+      指導教授：吳岳穎 老師｜
+      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub 專案儲存庫</a>
     </p>
   </footer>
 
   <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
     <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="" />
+      <img id="lightbox-img" src="assets/images/branding/mascot-star.png" alt="系統畫面預覽" />
       <p id="lightbox-caption" class="lightbox-caption"></p>
     </div>
   </div>

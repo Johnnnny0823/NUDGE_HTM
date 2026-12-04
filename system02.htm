@@ -3,24 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>系統展示 02：自律房與雲端防弊｜【B06】Nudge</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <title>system02 智慧任務管理｜Nudge 輕推式自律養成平台</title>
   <link rel="stylesheet" href="assets/css/style.css" />
 </head>
 <body>
-  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
-
   <header class="site-header">
     <nav class="nav-container" aria-label="主導覽列">
       <a class="brand" href="index.htm">
-        <span class="brand-icon">
-          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
-        </span>
+        <span class="brand-icon"><img src="assets/images/branding/mascot-star.png" alt="Nudge Logo" /></span>
         <span class="brand-text">
-          <span class="brand-title">NUDGE</span>
-          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+          <span class="brand-title">Nudge 輕推式自律養成平台</span>
+          <span class="brand-sub">中原大學資訊管理學系｜專題組別 B06</span>
         </span>
       </a>
       <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
@@ -29,98 +22,136 @@
       <ul class="nav-links">
         <li><a href="index.htm">專題簡介</a></li>
         <li><a href="team.htm">組員資料</a></li>
-        <li><a href="system01.htm">App 核心</a></li>
-        <li><a href="system02.htm" class="active">自律房與防弊</a></li>
-        <li><a href="system03.htm">Web 小鎮</a></li>
-        <li><a href="system04.htm">實體裝置</a></li>
+        <li><a href="system01.htm">系統總覽</a></li>
+        <li><a href="system02.htm" class="active">智慧任務</a></li>
+        <li><a href="system03.htm">專注計時</a></li>
+        <li><a href="system04.htm">健康生活</a></li>
+        <li><a href="system05.htm">AI 助手</a></li>
+        <li><a href="system06.htm">自律房</a></li>
+        <li><a href="system07.htm">角色養成</a></li>
+        <li><a href="system08.htm">Web 平台</a></li>
+        <li><a href="system09.htm">技術與研究</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section class="section reveal">
+    <section class="section reveal" style="margin-top:0;">
       <div class="section-header">
-        <h2 class="section-title">
-          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-          同儕自律房與雲端防弊機制
-        </h2>
-        <span class="section-sub">找朋友一起讀書運動不孤單，同時確保每筆分數都真實可信</span>
+        <h1 class="section-title" style="font-size:2rem;">讓每一個目標，都有可以開始的下一步。</h1>
+        <span class="section-sub">system02｜智慧任務管理</span>
       </div>
+      <p style="color: var(--ink-700);">
+        Nudge 讓使用者依照自己的學習及生活需求建立任務，並透過不同任務類型與權重，記錄每日目標的執行情形。不同於只計算完成事項數量的待辦清單，Nudge 可依實際設計的評分規則，呈現不同任務對每日自律表現的影響。
+      </p>
+    </section>
 
-      <div class="grid-2" style="align-items: start;">
-        <article class="shot-card reveal">
-          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 2-1：同儕自律房（期末衝刺自習室）— 看得到現在有幾位夥伴在線上、大家一起累積的進度與房間小屋">
-            <img src="assets/images/app-roomdetail.png" alt="Nudge 同儕自律房畫面" />
-            <span class="zoom-hint">
-              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-              點擊放大
-            </span>
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">要解決的使用者問題</h2></div>
+      <div class="card-sage">
+        <p>
+          傳統待辦清單裡，「倒垃圾」和「完成 2 小時期末複習」都只算完成 1 件事，容易讓人只挑簡單的小事做；此外，若忘記手動打勾，系統就無法記錄步數或睡眠等生活目標。Nudge 透過任務分類與權重設計，讓重要任務獲得應有的比重。
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">實際系統操作畫面</h2></div>
+      <div class="grid-2" style="align-items:start;">
+        <article class="shot-card">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 2-1：任務管理頁 — 上方顯示今日任務進度與下一個自律幣門檻（20 分），下方依優先度排序顯示任務。">
+            <img src="assets/images/screenshots/app-tasks.png" alt="Nudge 任務管理畫面" />
+            <span class="zoom-hint">點擊放大</span>
           </button>
           <div class="shot-body">
-            <h3>1. 找朋友一起開「自律房」</h3>
-            <p>
-              支援<strong>讀書專注、早睡、運動、走路步數和自訂主題</strong>五種房間。大家不用約好同一分鐘開始，每個人照自己的節奏打卡或計時即可；房主只能設定規則與審核誰能進房，沒辦法替別人按開始或偷改別人的成績。
-            </p>
+            <h3>任務分類、智慧排序與即時門檻提示</h3>
+            <p>支援「今日」、「自動追蹤」、「截止日」與「已完成」篩選，並可依分類與重要程度進行智慧排序。</p>
           </div>
         </article>
 
-        <div style="display: flex; flex-direction: column; gap: 1.35rem;">
-          <article class="card reveal">
-            <h3>
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-              低壓力的「同儕打氣訊號」
-            </h3>
-            <p>
-              不想讓別人看到具體幾點睡覺或走了幾步也沒關係！你可以選擇只發出簡單的狀態訊號（像是「剛重新振作起來」或「想要有人陪讀」），朋友就能點個貼圖幫你加油，既有陪伴感又不會被排名比較。
-            </p>
-          </article>
-
-          <article class="card reveal">
-            <h3>
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-              蘋果與安卓健康資料自動同步
-            </h3>
-            <p>
-              只要牽涉到睡眠、運動和步數的房間，都不能自己手打數字灌水，一定要從 Apple Health 或 Android Health Connect 同步真實紀錄。就算同一天同步好幾次，系統也只會把多出來的進度算進去，不會重複給分。
-            </p>
-          </article>
-
-          <article class="card reveal">
-            <h3>
-              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              雲端把關：斷網不掉單、也不能刷金幣
-            </h3>
+        <div style="display:flex;flex-direction:column;gap:1.2rem;">
+          <article class="card">
+            <h3>三種主要任務類型</h3>
             <ul class="feature-list">
-              <li><strong>斷網也能先記著：</strong>網路不穩時，完成的紀錄會先安全存在手機裡，連上網後自動補傳到雲端。</li>
-              <li><strong>核對真實時間：</strong>計時一定要先跟雲端報備開始時間，不能靠修改手機系統時間來偷賺專注分鐘。</li>
-              <li><strong>金幣只發一次：</strong>同一筆專注紀錄可以同時幫三個讀書房衝進度，但個人自律幣和經驗值只會領一次，並設有每日上限。</li>
+              <li><strong>手動固定任務：</strong>每日或週期性習慣，例如「完成 2 小時讀書」、「晚上 11:30 前睡覺」。</li>
+              <li><strong>期限型任務：</strong>帶有截止日期的作業或考試準備；提前至少 2 天建立並完成可獲額外 +5 枚自律幣（每月上限 15 枚、最多建立 3 個）。</li>
+              <li><strong>自動追蹤任務：</strong>連結專注時間或健康數據（如「步行超過 6,000 步」），達標即自動完成，不能手動隨意勾選。</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>程式碼實作評分公式與獎勵規則</h3>
+            <p style="margin-bottom:0.65rem;">依據 <code>lib/state/app_state.dart</code> 實際程式碼（<code>_weightedTaskScore</code> 與 <code>scoreCoinMilestones</code>）：</p>
+            <ul class="feature-list">
+              <li><strong>加權自律分數（0–100 分）：</strong><code>((已完成任務權重總和 / 今日全部任務權重總和) × 100)</code> 四捨五入。</li>
+              <li><strong>自律幣門檻：</strong>每日分數達 <strong>20、40、60、80、100</strong> 分時，每過一關發放 <strong>3 枚</strong>自律幣。</li>
+              <li><strong>防弊上限：</strong>每日最多獲得 <strong>15 枚</strong>、每週 <strong>100 枚</strong>、每月 <strong>400 枚</strong>，日界線為每日凌晨 05:00。</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">真實操作案例：一天三項目標怎麼算分？</h2></div>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>任務項目</th>
+              <th>任務類型</th>
+              <th>優先度／權重說明</th>
+              <th>完成後對分數與獎勵的影響</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1. 完成 2 小時讀書</td>
+              <td>手動任務（高優先）</td>
+              <td>高優先度倍率較高，佔今日總權重最大比例</td>
+              <td>打勾完成後分數大幅推進，跨越 20 / 40 分門檻可獲得 6 枚自律幣</td>
+            </tr>
+            <tr>
+              <td>2. 步行超過 6,000 步</td>
+              <td>自動追蹤任務（中優先）</td>
+              <td>由健康資料自動同步判定，含自動任務加成</td>
+              <td>達標自動完成並累計權重，跨越 60 分門檻再獲得 3 枚自律幣</td>
+            </tr>
+            <tr>
+              <td>3. 繳交專題進度報告</td>
+              <td>期限型任務（提前 ≥2 天建立）</td>
+              <td>計入今日完成權重，並具期限額外獎勵資格</td>
+              <td>完成後分數達標（80–100 分）並額外獲得 +5 枚期限任務獎勵幣</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-header"><h2 class="section-title">已驗證成果與限制</h2></div>
+      <div class="card-sage">
+        <span class="status-badge status-verified">已實作並通過單元測試</span>
+        <p>
+          任務權重計算、05:00 換日邏輯、每日／每週／每月金幣上限與跨端編輯同步均已在 Flutter 端實作並有測試覆蓋；唯正式防竄改雲端結算仍需待 Firebase Blaze 方案啟用並部署 Cloud Functions 後方能於線上環境全面強制執行。
+        </p>
+      </div>
+    </section>
+
     <div class="page-pager">
-      <a href="system01.htm" class="btn btn-secondary">← 上一頁：App 核心</a>
-      <a href="system03.htm" class="btn btn-primary">下一頁：Web 小鎮 →</a>
+      <a href="system01.htm" class="btn btn-secondary">← 上一頁：system01 系統總覽</a>
+      <a href="system03.htm" class="btn btn-primary">下一頁：system03 專注計時與紀錄 →</a>
     </div>
   </main>
 
   <footer class="site-footer">
-    <p>
-      © 2026 中原大學資訊管理學系 115 學年度畢業專題【B06】《Nudge 輕推式自律養成平台》｜
-      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
-    </p>
+    <p>© 2026 中原大學資訊管理學系 115 學年度畢業專題 B06 組《Nudge 輕推式自律養成平台》｜指導教授：吳岳穎 老師</p>
   </footer>
 
   <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
     <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
-    <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="" />
-      <p id="lightbox-caption" class="lightbox-caption"></p>
-    </div>
+    <div class="lightbox-content"><img id="lightbox-img" src="assets/images/branding/mascot-star.png" alt="系統畫面預覽" /><p id="lightbox-caption" class="lightbox-caption"></p></div>
   </div>
-
   <script src="assets/js/main.js"></script>
 </body>
 </html>
