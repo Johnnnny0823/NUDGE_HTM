@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>組員資料｜【B06】Nudge 輕推式自律養成平台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon">
+          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">NUDGE</span>
+          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm">專題簡介</a></li>
+        <li><a href="team.htm" class="active">組員資料</a></li>
+        <li><a href="system01.htm">App 核心</a></li>
+        <li><a href="system02.htm">自律房與帳本</a></li>
+        <li><a href="system03.htm">Web 小鎮</a></li>
+        <li><a href="system04.htm">實體裝置</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section reveal">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          專題團隊成員（組別：B06）
+        </h2>
+        <span class="section-sub">中原大學 115 學年度資訊管理畢業專題《Nudge 輕推式自律養成平台》</span>
+      </div>
+
+      <div class="placeholder-note">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+        <div>
+          <strong>照片替換提示：</strong>已依據專題企畫書填入 B06 全體 6 位組員之學號、系級與專業組織分工；目前頭像使用 Nudge 像素角色精靈圖作為代表，若需更換為個人真實照片，只需將照片放入 <code>assets/avatars/</code> 並修改對應 <code>&lt;img src="..."&gt;</code> 即可。
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <!-- 組員 1: 吳紘在 -->
+        <article class="member-card reveal">
+          <div class="member-top">
+            <img class="member-photo" src="assets/avatars/character_0.png" alt="吳紘在 頭像" />
+            <div class="member-meta">
+              <h3>吳紘在</h3>
+              <span class="member-id">企管三甲（四甲）｜ 學號：11241146</span>
+              <p class="member-role">分工：系統分析與設計、技術研究、介面設計、前後端開發、系統整合與測試、簡報與影片</p>
+            </div>
+          </div>
+          <div>
+            <div class="member-section-label">自我介紹</div>
+            <p class="member-text">
+              跨領域參與資管系畢業專題，負責 Nudge 的系統架構規劃、技術研究、核心前後端開發與軟硬體整合測試，專注於將行為設計理念轉化為穩定可靠的跨平台產品。
+            </p>
+          </div>
+          <div>
+            <div class="member-section-label">專題參與心得</div>
+            <p class="member-text">
+              從企畫發想一路走到 Flutter App、Web 像素小鎮、Firebase 雲端帳本與 ESP32 實體專注裝置的整合，深刻體會到「讓努力被看見」不只是介面設計，更需要後端交易一致性與嚴謹的權限邊界來支撐。
+            </p>
+          </div>
+        </article>
+
+        <!-- 組員 2: 吳柏偉 -->
+        <article class="member-card reveal">
+          <div class="member-top">
+            <img class="member-photo" src="assets/avatars/character_1.png" alt="吳柏偉 頭像" />
+            <div class="member-meta">
+              <h3>吳柏偉</h3>
+              <span class="member-id">資管三甲（四甲）｜ 學號：11244105</span>
+              <p class="member-role">分工：專案發想、市場分析、文件資料、計畫書統整、簡報製作</p>
+            </div>
+          </div>
+          <div>
+            <div class="member-section-label">自我介紹</div>
+            <p class="member-text">
+              就讀中原大學資訊管理學系，在團隊中主要負責市場環境調查、競品分析（PEST／SWOT／五力／STP）、企畫書統整與簡報視覺編排，確保產品定位清晰且切合目標族群需求。
+            </p>
+          </div>
+          <div>
+            <div class="member-section-label">專題參與心得</div>
+            <p class="member-text">
+              透過系統化比較市面上 Todoist、Forest、Habitica 與 Finch 等產品，我們更確定 Nudge「整合型輕推循環」的差異化價值。在統整計畫書與簡報的過程中，也大幅提升了將技術特色轉譯為清晰產品故事的能力。
+            </p>
+          </div>
+        </article>
+
+        <!-- 組員 3: 鄭翔元 -->
+        <article class="member-card reveal">
+          <div class="member-top">
+            <img class="member-photo" src="assets/avatars/character_2.png" alt="鄭翔元 頭像" />
+            <div class="member-meta">
+              <h3>鄭翔元</h3>
+              <span class="member-id">資管三乙（四乙）｜ 學號：11244213</span>
+              <p class="member-role">分工：介面設計、前端功能撰寫、系統整合與測試、簡報製作</p>
+            </div>
+          </div>
+          <div>
+            <div class="member-section-label">自我介紹</div>
+            <p class="member-text">
+              就讀中原大學資訊管理學系，負責前端介面設計、功能實作、跨端系統整合測試及專題簡報製作，致力於讓使用者在日常操作中感受到流暢且無壓力的互動體驗。
+            </p>
+          </div>
+          <div>
+            <div class="member-section-label">專題參與心得</div>
+            <p class="member-text">
+              在實作前端介面與進行整合測試時，必須不斷站在學生與一般使用者的角度思考操作流程。看到原本停留在線框圖的功能逐步變成可實際點擊、互動並與雲端同步的畫面，非常有成就感。
+            </p>
+          </div>
+        </article>
+
+        <!-- 組員 4: 黃楙登 -->
+        <article class="member-card reveal">
+          <div class="member-top">
+            <img class="member-photo" src="assets/avatars/character_3.png" alt="黃楙登 頭像" />
+            <div class="member-meta">
+              <h3>黃楙登</h3>
+              <span class="member-id">資管三乙（四乙）｜ 學號：11244215</span>
+              <p class="member-role">分工：專案發想、市場分析、文件資料、計畫書統整、影片製作</p>
+            </div>
+          </div>
+          <div>
+            <div class="member-section-label">自我介紹</div>
+            <p class="member-text">
+              就讀中原大學資訊管理學系，參與專題初期發想、市場與需求分析、文件資料撰寫統整，以及專題展示影片製作，協助將系統核心價值生動地呈現給評審與使用者。
+            </p>
+          </div>
+          <div>
+            <div class="member-section-label">專題參與心得</div>
+            <p class="member-text">
+              從痛點訪談、需求優先級排序到最終專題影片的腳本與剪輯，讓我學會如何將複雜的跨端功能濃縮成有溫度的使用情境，也讓團隊在開發過程中始終對齊「陪伴與輕推」的初衷。
+            </p>
+          </div>
+        </article>
+
+        <!-- 組員 5: 林晨 -->
+        <article class="member-card reveal">
+          <div class="member-top">
+            <img class="member-photo" src="assets/avatars/character_4.png" alt="林晨 頭像" />
+            <div class="member-meta">
+              <h3>林晨</h3>
+              <span class="member-id">資管三乙（四乙）｜ 學號：11244229</span>
+              <p class="member-role">分工：介面設計、前端功能撰寫、系統整合與測試、影片製作</p>
+            </div>
+          </div>
+          <div>
+            <div class="member-section-label">自我介紹</div>
+            <p class="member-text">
+              就讀中原大學資訊管理學系，負責介面視覺設計、前端功能撰寫、系統整合測試與展示影片製作，注重細節呈現與整體視覺風格的一致性。
+            </p>
+          </div>
+          <div>
+            <div class="member-section-label">專題參與心得</div>
+            <p class="member-text">
+              打造 Nudge 的星光像素風格與角色回饋介面是一段很有趣的挑戰，我們希望每一張畫面都能傳達「不責備、溫柔陪伴」的氛圍。在測試與拍片的過程中，也更懂得團隊溝通與版本協調的重要性。
+            </p>
+          </div>
+        </article>
+
+        <!-- 組員 6: 蘇奕安 -->
+        <article class="member-card reveal">
+          <div class="member-top">
+            <img class="member-photo" src="assets/avatars/character_0.png" alt="蘇奕安 頭像" />
+            <div class="member-meta">
+              <h3>蘇奕安</h3>
+              <span class="member-id">資管三乙（四乙）｜ 學號：11244244</span>
+              <p class="member-role">分工：介面設計、前端功能撰寫、後端功能撰寫、系統整合與測試</p>
+            </div>
+          </div>
+          <div>
+            <div class="member-section-label">自我介紹</div>
+            <p class="member-text">
+              就讀中原大學資訊管理學系，橫跨前端介面、後端資料庫與 Cloud Functions 功能撰寫，並參與系統整合與測試，協助確保 App、Web 與雲端資料的穩定同步。
+            </p>
+          </div>
+          <div>
+            <div class="member-section-label">專題參與心得</div>
+            <p class="member-text">
+              在前後端串接與 Firestore Security Rules 測試中，學到了如何在功能彈性與資料安全之間取得平衡，尤其是設計家長陪伴與團體授權邊界時，更深刻理解權限控管在實務系統中的關鍵地位。
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <a href="index.htm" class="btn btn-secondary">← 上一頁：專題簡介</a>
+      <a href="system01.htm" class="btn btn-primary">下一頁：App 核心展示 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © 2026 中原大學資訊管理學系 115 學年度畢業專題【B06】《Nudge 輕推式自律養成平台》｜
+      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
+    </p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

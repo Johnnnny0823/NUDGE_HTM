@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>系統展示 01：App 核心體驗｜Nudge 畢業專題</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon">
+          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">NUDGE</span>
+          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm">專題簡介</a></li>
+        <li><a href="team.htm">組員資料</a></li>
+        <li><a href="system01.htm" class="active">App 核心</a></li>
+        <li><a href="system02.htm">自律房與帳本</a></li>
+        <li><a href="system03.htm">Web 小鎮</a></li>
+        <li><a href="system04.htm">實體裝置</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section reveal">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+          行動端核心體驗（Flutter App）
+        </h2>
+        <span class="section-sub">像素小屋陪伴、加權任務管理、專注計時與三階角色進化</span>
+      </div>
+
+      <div class="grid-2">
+        <article class="shot-card reveal">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-1：Nudge 個人小屋首頁 — 結合像素夥伴、等級進度、自律幣與今日委託氣泡">
+            <img src="assets/images/app-home.png" alt="Nudge 個人小屋首頁" />
+            <span class="zoom-hint">
+              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              點擊放大
+            </span>
+          </button>
+          <div class="shot-body">
+            <h3>1. 溫馨像素小屋與夥伴首頁</h3>
+            <p>
+              打開 App 即進入專屬的星光木屋空間，上方顯示目前等級、經驗條與自律幣餘額。夥伴角色會主動以對話氣泡提示「今日最優先的一小步」（Daily Next Action），使用者也可隨時替換角色與家具佈置，將枯燥的習慣追蹤轉化為具歸屬感的陪伴體驗。
+            </p>
+          </div>
+        </article>
+
+        <article class="shot-card reveal">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-2：委託任務管理 — 支援智慧排序、優先級權重與健康數據自動連動">
+            <img src="assets/images/app-tasks.png" alt="Nudge 任務管理畫面" />
+            <span class="zoom-hint">
+              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              點擊放大
+            </span>
+          </button>
+          <div class="shot-body">
+            <h3>2. 加權委託任務與智慧排序</h3>
+            <p>
+              支援手動任務、截止時間任務與健康自動連動任務（如「步行超過 6000 步」）。系統依據任務重要程度（高／中／低）計算加權自律分數，並以臺北時間 05:00 作為每日重置界線，貼合學生與現代人作息。
+            </p>
+          </div>
+        </article>
+
+        <article class="shot-card reveal">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-3：專注計時與雲端結算 — 支援番茄鐘節奏與環境白噪音，獎勵由雲端統一確認">
+            <img src="assets/images/focus-result.png" alt="Nudge 專注完成畫面" />
+            <span class="zoom-hint">
+              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              點擊放大
+            </span>
+          </button>
+          <div class="shot-body">
+            <h3>3. 專注計時與雲端即時結算</h3>
+            <p>
+              提供 25+5 與 50+10 分鐘雙模式番茄鐘計時，並內建雨聲、營火、溪流等環境白噪音。完成專注後不會由前端直接發獎，而是透過耐久 Outbox 送交 Cloud Reward Ledger 驗證經過時間與每日上限後，再發放自律幣與角色經驗值。
+            </p>
+          </div>
+        </article>
+
+        <article class="shot-card reveal">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 1-4：角色升級與三階進化 — 努力累積真實經驗，解鎖專屬外觀與圖鑑故事">
+            <img src="assets/images/level-up.png" alt="Nudge 角色升級畫面" />
+            <span class="zoom-hint">
+              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              點擊放大
+            </span>
+          </button>
+          <div class="shot-body">
+            <h3>4. 角色升級與三階進化路線</h3>
+            <p>
+              每位角色系列皆具備「Stage 1（初始階）→ Stage 2 → Stage 3」完整三階進化鏈。商城僅販售初始階角色，後續進化完全仰賴使用者的真實專注與任務經驗值解鎖，並於後端呼叫 <code>equipRewardAvatar</code> 驗證資格，落實「角色是努力的回饋，而非付費數值優勢」。
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <a href="team.htm" class="btn btn-secondary">← 上一頁：組員資料</a>
+      <a href="system02.htm" class="btn btn-primary">下一頁：自律房與帳本 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © 2026 中原大學資訊管理學系 115 學年度畢業專題《Nudge》｜
+      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
+    </p>
+  </footer>
+
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

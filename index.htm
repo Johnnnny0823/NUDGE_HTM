@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>【B06】Nudge 輕推式自律養成平台｜中原大學資管系 115 學年度畢業專題</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon">
+          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">NUDGE</span>
+          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm" class="active">專題簡介</a></li>
+        <li><a href="team.htm">組員資料</a></li>
+        <li><a href="system01.htm">App 核心</a></li>
+        <li><a href="system02.htm">自律房與帳本</a></li>
+        <li><a href="system03.htm">Web 小鎮</a></li>
+        <li><a href="system04.htm">實體裝置</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero reveal">
+      <div>
+        <h1><span class="accent-word">Nudge</span> 輕推式自律養成平台</h1>
+        <p class="lead">
+          <strong>使努力不只被記錄，也能被清楚看見。</strong><br />
+          整合 <strong>Flutter 行動應用</strong>、<strong>Web 像素小鎮儀表板</strong>、<strong>Google Gemini AI 自律導師</strong>、<strong>Firebase 雲端真相帳本</strong>與 <strong>ESP32-S3 專注桌面裝置</strong>，將任務、專注、健康與社群陪伴串聯為持續循環的成長系統。
+        </p>
+        <div class="hero-actions">
+          <a href="system01.htm" class="btn btn-primary">探索系統畫面展示 →</a>
+          <a href="team.htm" class="btn btn-secondary">認識 B06 團隊（6 位成員）</a>
+          <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener" class="btn btn-secondary">GitHub 原始碼</a>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <div class="mascot-card">
+          <div id="mascot-bubble" class="speech-bubble">今天只要完成一小步，就是前進。</div>
+          <img id="mascot-sprite" class="mascot-sprite" src="assets/avatars/character_0.png" alt="Nudge 夥伴角色" title="點擊角色切換每日輕推語錄" />
+          <div class="mascot-hint">點擊角色切換每日輕推語錄</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. 專題緣起 -->
+    <section class="section reveal" id="origin">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          專題緣起
+        </h2>
+        <span class="section-sub">數位賦能時代下，打造不製造焦慮的「輕推式自律」</span>
+      </div>
+
+      <div class="origin-split">
+        <article class="origin-prose">
+          <div>
+            <h3>單一工具分散與持續動機不足</h3>
+            <p>
+              在現代學生與年輕族群的日常生活中，「自律」往往不是不知道該做什麼，而是很難持續下去。根據數位發展部 2025 年數位近用調查，台灣個人上網率已達 90.3%，TWNIC 2025 報告亦強調以「數位賦能」協助自我成長。然而，現有工具大多只能解決單一環節：待辦清單缺少長期回饋、番茄鐘無法連動任務與健康狀態、健康 App 的睡眠與步數數據往往只是「被動觀看」，難以轉化為具體行動。
+            </p>
+          </div>
+          <div>
+            <h3>從「監控與責備」轉向「輕推與陪伴」</h3>
+            <p>
+              本專題取名 <strong>Nudge（輕推）</strong>，正是希望透過適時提醒、可視化回饋與同儕／家庭陪伴，協助使用者一步步接近目標。同時開發 <strong>ESP32-S3 專注桌面裝置</strong>，讓使用者不必拿起手機即可開始專注，減少滑手機的干擾，並以「個人自主權」與「雲端不可竄改帳本」保障資料安全與公平性。
+            </p>
+          </div>
+        </article>
+
+        <aside class="card-parchment" style="display: flex; flex-direction: column; justify-content: space-between; gap: 1.2rem;">
+          <div>
+            <h3>
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              三大連動差異化核心
+            </h3>
+            <ul class="feature-list">
+              <li><strong>功能連動：</strong>將任務、專注、健康紀錄與桌面裝置整合為共同每日摘要。</li>
+              <li><strong>回饋連動：</strong>將日常行動轉化為自律分數、自律幣、徽章與三階角色成長。</li>
+              <li><strong>場景連動：</strong>從個人行動延伸至好友、自律房、家長陪伴與團體管理。</li>
+            </ul>
+          </div>
+          <p style="font-size: 0.88rem; border-top: 1px solid rgba(52,38,92,0.16); padding-top: 0.85rem;">
+            日界線統一採臺北時間（Asia/Taipei）05:00 換日，貼合學生與年輕族群作息。
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. 專題特色 -->
+    <section class="section reveal" id="features">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          專題特色
+        </h2>
+        <span class="section-sub">五大面向（每日行動、即時回饋、長期紀錄、社群陪伴、資料分析）</span>
+      </div>
+
+      <div class="features-layout">
+        <article class="feature-spotlight">
+          <div>
+            <h3>
+              <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              雲端真相帳本與資料驅動 AI
+            </h3>
+            <p style="color: var(--text-muted); margin-top: 0.75rem;">
+              Nudge 採用 <strong>Durable Outbox</strong> 與 <strong>Cloud Reward Ledger</strong> 確保跨端資料不重複、不遺失；同時整合 <strong>Google Gemini（Firebase AI）</strong> 打造溫和陪伴式的「AI 自律導師」。
+            </p>
+            <ul class="feature-list" style="color: var(--text-muted); margin-top: 1rem;">
+              <li><strong>防弊與去重：</strong>App、Web 與實體裝置事件皆帶唯一 ID，由 Cloud 驗證後統一發放獎勵。</li>
+              <li><strong>今日診斷與週報分析：</strong>AI 讀取近 7 天真實每日摘要，生成行為盲點與具體微行動建議。</li>
+              <li><strong>靠自律獲得獎勵：</strong>角色二、三階進化只能靠真實經驗解鎖，商城絕不破壞努力價值。</li>
+            </ul>
+          </div>
+          <a href="system02.htm" class="btn btn-secondary" style="align-self: flex-start;">查看自律房與帳本設計 →</a>
+        </article>
+
+        <div class="feature-stack">
+          <article class="feature-row">
+            <div class="feature-icon-box">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3>陪伴而非監控：多角色授權邊界</h3>
+              <p>透過 <code>relationship_memberships</code> 與同意範圍（<code>Consent Scope</code>），孩子可自主決定讓家長查看哪些趨勢週報；團體成員亦可隨時撤回成果摘要分享。</p>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-icon-box">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <div>
+              <h3>App、Web 與健康平台無縫協作</h3>
+              <p>App 負責每日行動與 HealthKit／Health Connect 自動同步；Web 像素小鎮負責行動年鑑、壓力雷達、自律天氣、時間膠囊與團體挑戰管理。</p>
+            </div>
+          </article>
+
+          <article class="feature-row">
+            <div class="feature-icon-box">
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 15"/></svg>
+            </div>
+            <div>
+              <h3>ESP32-S3 專注桌面裝置軟硬整合</h3>
+              <p>整合圓形螢幕、旋鈕、LED 燈條、光感測器與蜂鳴器，透過 BLE GATT 與手機溝通，支援離線 NVS 暫存與 ACK 確認機制，減少滑手機分心。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 系統總覽與架構 -->
+    <section class="section reveal" id="architecture">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          全系統生態架構
+        </h2>
+        <span class="section-sub">App、Web、健康平台、AI 與實體裝置共用單一雲端真相</span>
+      </div>
+      <div class="card">
+        <p>
+          Flutter App 負責每日行動與健康授權同步，ESP32-S3 桌面裝置透過 BLE GATT 提交離線／即時專注事件，Web Dashboard 提供趨勢分析與裝置指派管理，所有資料皆匯流至 Firebase Cloud Firestore 與 Cloud Functions 統一結算並驅動 Gemini AI 個人化建議。
+        </p>
+        <div class="arch-diagram">
+          <div class="arch-node">
+            <span class="node-badge">MOBILE</span>
+            <h4>Flutter App</h4>
+            <p>每日委託任務、番茄鐘、像素小屋、角色進化圖鑑與 AI 自律導師</p>
+          </div>
+          <div class="arch-node">
+            <span class="node-badge">HEALTH &amp; AI</span>
+            <h4>Health &amp; Gemini</h4>
+            <p>串接 HealthKit / Health Connect 同步數據，並由 Gemini 生成週報分析</p>
+          </div>
+          <div class="arch-node core">
+            <span class="node-badge">CLOUD TRUTH</span>
+            <h4>Firebase Ledger</h4>
+            <p>Auth、Firestore Rules、App Check、Cloud Functions 去重與裝置指派</p>
+          </div>
+          <div class="arch-node">
+            <span class="node-badge">WEB</span>
+            <h4>Web 像素小鎮</h4>
+            <p>成長紀錄館、行動年鑑、家庭庭院、團體會館與 Flask API 後台原型</p>
+          </div>
+          <div class="arch-node">
+            <span class="node-badge">HARDWARE</span>
+            <h4>ESP32-S3 裝置</h4>
+            <p>圓形螢幕、旋鈕、LED 燈條、BLE GATT、NVS 離線暫存與 ACK 同步</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 專題貢獻 -->
+    <section class="section reveal" id="contributions">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          專題貢獻
+        </h2>
+        <span class="section-sub">分別說明對學術界與實務界之具體價值</span>
+      </div>
+      <div class="grid-2">
+        <article class="card-parchment">
+          <h3>
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            對學術界之貢獻
+          </h3>
+          <ul class="feature-list">
+            <li>
+              <strong>去懲罰化自律成長循環模型：</strong>提出「每日行動、即時回饋、長期紀錄、社群陪伴、資料分析」五面向整合模型，並以溫柔恢復步驟（Recovery Step）取代傳統連續天數歸零懲罰，為數位健康與行為設計研究提供實證原型。
+            </li>
+            <li>
+              <strong>非對稱關係中的細粒度隱私授權：</strong>透過 <code>Consent Scope</code> 與可撤回之成果摘要，驗證如何在家庭陪伴與教育團體管理中，同時滿足關懷需求與個人資料自主權。
+            </li>
+            <li>
+              <strong>多端事件去重與帳本一致性架構：</strong>結合離線 Durable Outbox、裝置端 NVS 唯一事件 ID + ACK 機制與伺服器端不可變 Receipt，為分散式應用與軟硬整合系統提供可追溯參考架構（ADR-0001 至 ADR-0019）。
+            </li>
+          </ul>
+        </article>
+
+        <article class="card-parchment">
+          <h3>
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            對實務界之貢獻
+          </h3>
+          <ul class="feature-list">
+            <li>
+              <strong>具備商業化潛力的 Freemium 全端產品：</strong>完整實作 Flutter 雙平台 App、Web 互動小鎮、Firebase 後端與 Flask API 原型，可直接延伸應用於校園讀書會、補習班管理與企業健康促進方案。
+            </li>
+            <li>
+              <strong>健康數據與激勵機制防弊方案：</strong>解決健康同步與遊戲化獎勵常見的重複刷分問題，以伺服器時間與每日／每週上限進行交易式結算，確保虛擬激勵與真實努力嚴格掛鉤。
+            </li>
+            <li>
+              <strong>低干擾軟硬整合專注方案：</strong>以 XIAO ESP32-S3 實作可獨立離線計時的實體桌面專注裝置，搭配藍牙 BLE GATT 自動補傳與 Web 後台指派，有效降低使用者在專注期間滑手機分心的風險。
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <span class="section-sub">中原大學資訊管理學系 115 學年度畢業專題【B06】— Nudge</span>
+      <a href="team.htm" class="btn btn-primary">下一頁：組員資料 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © 2026 中原大學資訊管理學系 115 學年度畢業專題【B06】《Nudge 輕推式自律養成平台》｜
+      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
+    </p>
+  </footer>
+
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

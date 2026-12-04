@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>系統展示 02：自律房與雲端帳本｜Nudge 畢業專題</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <canvas id="starfield-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="主導覽列">
+      <a class="brand" href="index.htm">
+        <span class="brand-icon">
+          <img src="assets/avatars/character_0.png" alt="Nudge 像素角色" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">NUDGE</span>
+          <span class="brand-sub">中原大學資管系 115 學年度畢業專題【B06】</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展開選單" aria-expanded="false">
+        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.htm">專題簡介</a></li>
+        <li><a href="team.htm">組員資料</a></li>
+        <li><a href="system01.htm">App 核心</a></li>
+        <li><a href="system02.htm" class="active">自律房與帳本</a></li>
+        <li><a href="system03.htm">Web 小鎮</a></li>
+        <li><a href="system04.htm">實體裝置</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section reveal">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg class="ui-icon ui-icon-lg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          同儕自律房與雲端真相帳本
+        </h2>
+        <span class="section-sub">多活動自律空間、同儕共振訊號與防竄改 Activity Ledger</span>
+      </div>
+
+      <div class="grid-2" style="align-items: start;">
+        <article class="shot-card reveal">
+          <button type="button" class="shot-thumb-wrap" data-lightbox data-caption="圖 2-1：同儕自律房（期末衝刺自習室）— 即時顯示在線人數、共同目標進度與角色小屋">
+            <img src="assets/images/app-roomdetail.png" alt="Nudge 同儕自律房畫面" />
+            <span class="zoom-hint">
+              <svg class="ui-icon" style="width:14px;height:14px" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              點擊放大
+            </span>
+          </button>
+          <div class="shot-body">
+            <h3>1. 長期同儕自律房（Study Rooms）</h3>
+            <p>
+              支援<strong>讀書專注、睡眠、運動、步數與自訂活動</strong>五大類型房間。房內所有成員獨立進行自己的活動計時或健康數據同步，房主僅負責房間規則與審核，絕不能遠端啟動或修改他人進度。
+            </p>
+          </div>
+        </article>
+
+        <div style="display: flex; flex-direction: column; gap: 1.35rem;">
+          <article class="card reveal">
+            <h3>
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              溫柔同儕共振（Resonance Signal）
+            </h3>
+            <p>
+              為了減少社群比較壓力，成員可自行選擇開啟 <code>Room Resonance Preference</code>，分享最長 24 小時的非診斷性狀態訊號（例如「正在溫柔重啟」或「想要有人陪」）。其他成員可點擊固定格式的「支持回應（Support Acknowledgement）」給予鼓勵，但不洩漏任何精確健康數值或排名。
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              Apple Health / Health Connect 整合
+            </h3>
+            <p>
+              睡眠、運動與步數型自律房不開放手動灌水，必須透過系統授權的健康 Adapter 同步每日快照。即使同日多次同步，Cloud 也會建立不可變的 Correction Receipt，精準計算房間貢獻增量而不會重複發放獎勵。
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <h3>
+              <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Cloud Reward Ledger 防弊與離線保護
+            </h3>
+            <ul class="feature-list">
+              <li><strong>Durable Outbox：</strong>斷網或訊號不穩時，活動事件先暫存於本機耐久佇列，恢復連線後自動補送而不遺失。</li>
+              <li><strong>伺服器時間檢核：</strong>計時活動必須先送出 <code>started</code> 生命週期事件，申報時數不得超過 Cloud 實際觀察到的經過時間。</li>
+              <li><strong>一筆行動、一次個人獎勵：</strong>同一筆專注或步數紀錄可同時貢獻給多個已授權的自律房，但個人自律幣與角色 XP 僅結算一次，並受每日／每週／每月伺服器上限保護。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-pager">
+      <a href="system01.htm" class="btn btn-secondary">← 上一頁：App 核心</a>
+      <a href="system03.htm" class="btn btn-primary">下一頁：Web 小鎮 →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      © 2026 中原大學資訊管理學系 115 學年度畢業專題《Nudge》｜
+      <a href="https://github.com/z1nnz/graduation-project-nudge" target="_blank" rel="noopener">GitHub Repository</a>
+    </p>
+  </footer>
+
+  <div id="lightbox-modal" class="lightbox-modal" role="dialog" aria-modal="true" aria-label="系統畫面放大檢視">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="關閉">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
